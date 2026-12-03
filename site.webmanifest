@@ -1,7 +1,7 @@
 {
-  "name": "Salauddin",
-  "short_name": "Salauddin",
-  "description": "Official website of Salauddin, founder of CCU Studios; also known online as Salauddin Saif.",
+  "name": "Veu | Salauddin",
+  "short_name": "Veu",
+  "description": "Veu is a tech startup and creative organization founded by Salauddin, building AI, ERP software and original universes.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#0a0b10",
