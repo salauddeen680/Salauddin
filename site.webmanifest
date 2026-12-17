@@ -1,15 +1,15 @@
 {
   "name": "VEU | Salauddin",
   "short_name": "VEU",
-  "description": "VEU is a tech startup and creative organization founded by Salauddin, building AI, ERP software and original universes.",
+  "description": "VEU is a technology studio founded by Salauddin, building custom websites, standalone Android apps, ERP systems and AI tools.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#08080A",
-  "theme_color": "#08080A",
+  "background_color": "#050507",
+  "theme_color": "#050507",
   "icons": [
     {
       "src": "./logo.jpg",
-      "sizes": "860x833",
+      "sizes": "any",
       "type": "image/jpeg"
     }
   ]
