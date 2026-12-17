@@ -679,25 +679,27 @@
     .flip-hint{position:absolute;z-index:5;left:50%;right:auto;bottom:14px;transform:translateX(-50%);display:inline-flex;align-items:center;gap:8px;max-width:calc(100% - 24px);white-space:nowrap;padding:8px 13px;border:1px solid rgba(239,244,252,.3);border-radius:999px;background:rgba(5,5,7,.78);color:#f4f6fa;font-size:.72rem;font-weight:650;letter-spacing:.015em;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
     .flip-hint-back{opacity:0;visibility:hidden}.flip-card.is-flipped .flip-hint-front{opacity:0;visibility:hidden}.flip-card.is-flipped .flip-hint-back{opacity:1;visibility:visible}
     .flip-hint-dot{width:6px;height:6px;border-radius:50%;background:#e7edf6;box-shadow:0 0 10px rgba(235,243,255,.8)}
-    /* Real artwork sizing: image is full-bleed, title gradient is confined to its foot. */
-    .characters.corridor,.rail.corridor{position:relative;display:flex;flex-direction:column;gap:34px;overflow:visible;perspective:1500px;transform-style:preserve-3d;padding:24px 0 54px;scroll-snap-type:none}
-    .corridor::before{content:"";position:absolute;z-index:-1;top:0;bottom:0;left:50%;width:1px;transform:translateX(-50%);background:linear-gradient(transparent,rgba(202,216,236,.3) 12%,rgba(202,216,236,.08) 88%,transparent);box-shadow:0 0 26px rgba(190,210,240,.18)}
-    .corridor::after{content:"";position:absolute;z-index:-1;left:50%;top:0;bottom:0;width:min(760px,100%);transform:translateX(-50%);background:repeating-linear-gradient(0deg,transparent 0 76px,rgba(194,211,234,.055) 77px,transparent 79px);mask-image:linear-gradient(transparent,#000 12%,#000 88%,transparent);pointer-events:none}
-    .corridor-card{position:relative;display:block;flex:none;width:min(46%,430px);margin:0 auto 0 2%;aspect-ratio:3/4;overflow:hidden;border:1px solid rgba(224,234,248,.2);border-radius:19px;background:#090a0e;transform-style:preserve-3d;backface-visibility:visible;box-shadow:0 28px 70px rgba(0,0,0,.45),0 0 35px rgba(174,194,224,.045);will-change:transform,filter,opacity}
-    .corridor-card:nth-child(even){margin-left:auto;margin-right:2%}
+    /* TRUE PINNED 3D CORRIDOR: the world moves toward the camera on the Z axis. */
+    .corridor-stage,.depth-stage{position:relative;width:100%;height:100vh;height:100svh;min-height:540px;perspective:1000px;-webkit-perspective:1000px;overflow:hidden;isolation:isolate;border:1px solid rgba(215,228,246,.13);border-radius:24px;background:radial-gradient(ellipse at 50% 48%,rgba(106,126,157,.12),transparent 55%),linear-gradient(180deg,rgba(13,15,21,.55),rgba(3,4,7,.88));box-shadow:inset 0 1px rgba(255,255,255,.06),0 28px 90px rgba(0,0,0,.34);contain:layout paint style;touch-action:pan-y}
+    .corridor-stage:before,.depth-stage:before{content:"";position:absolute;inset:0;z-index:8;pointer-events:none;background:radial-gradient(ellipse at center,transparent 35%,rgba(2,3,6,.56) 100%)}
+    .corridor-world,.depth-world{position:absolute;inset:0;transform-style:preserve-3d;-webkit-transform-style:preserve-3d;will-change:transform;transform:translate3d(0,0,0)}
+    .corridor-floor{position:absolute;left:-75%;right:-75%;height:190%;bottom:-111%;transform-origin:50% 0;transform:rotateX(82deg) translate3d(0,0,-180px);background-image:linear-gradient(rgba(190,211,240,.22) 1px,transparent 1px),linear-gradient(90deg,rgba(190,211,240,.2) 1px,transparent 1px);background-size:58px 58px;-webkit-mask-image:linear-gradient(180deg,rgba(0,0,0,.95),rgba(0,0,0,.55) 55%,transparent 92%);mask-image:linear-gradient(180deg,rgba(0,0,0,.95),rgba(0,0,0,.55) 55%,transparent 92%);box-shadow:0 -1px 30px rgba(164,195,238,.08);pointer-events:none}
+    .corridor-floor:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 48.9%,rgba(213,229,250,.5) 50%,transparent 51.1%);filter:drop-shadow(0 0 12px rgba(180,210,250,.45))}
+    .corridor-card,.comic{position:absolute!important;top:50%;left:50%;display:block;width:clamp(178px,26vw,330px);aspect-ratio:3/4;margin:0!important;overflow:hidden;border:1px solid rgba(224,234,248,.28);border-radius:18px;background:#090a0e;transform-style:preserve-3d;-webkit-transform-style:preserve-3d;backface-visibility:visible;box-shadow:0 24px 80px rgba(0,0,0,.62),0 0 32px rgba(174,194,224,.1);will-change:transform,opacity,filter;pointer-events:auto;isolation:isolate}
+    .corridor-card img,.character>img,.comic-cover>img{position:absolute;inset:0;display:block;width:100%!important;height:100%!important;max-width:none;object-fit:cover!important;object-position:center top!important;opacity:1!important;filter:none!important}
     .character{height:auto;min-height:0}
-    .character>img,.comic-cover>img{position:absolute;inset:0;display:block;width:100%!important;height:100%!important;max-width:none;object-fit:cover!important;object-position:center top!important;opacity:1!important;filter:none;transform:none}
-    .character-info{position:absolute;z-index:4;inset:auto 0 0;padding:58px 17px 17px;background:linear-gradient(180deg,transparent 0%,rgba(4,5,8,.1) 22%,rgba(4,5,8,.92) 100%)!important;pointer-events:none}
-    .character-info h3{color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.55)}
-    .character-info span{color:#dce5f2;text-shadow:0 2px 10px rgba(0,0,0,.7)}
-    .comic{width:min(46%,430px);margin:0 auto 0 2%;aspect-ratio:3/4;overflow:visible;scroll-snap-align:none;display:block;position:relative;transform-style:preserve-3d}
-    .comic:nth-child(even){margin-left:auto;margin-right:2%}
-    .comic-cover{position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto;border-radius:19px;overflow:hidden;background:#090a0e}
-    .comic-cover img{position:absolute;inset:0;width:100%!important;height:100%!important;max-width:none;object-fit:cover!important;object-position:center top!important;display:block;opacity:1!important;filter:none}
-    .comic h3{position:absolute;z-index:4;left:0;right:0;bottom:0;margin:0;padding:55px 15px 16px;color:#fff;font-size:.92rem;background:linear-gradient(180deg,transparent,rgba(4,5,8,.94));border-radius:0 0 19px 19px;pointer-events:none}
-    .character::before,.character::after,.comic-cover::after{pointer-events:none}
-    .character::before,.comic::before{content:"";position:absolute;z-index:3;inset:0;border-radius:inherit;background:linear-gradient(115deg,transparent 20%,rgba(255,255,255,.13) 48%,transparent 65%);transform:translateX(-130%);opacity:0;pointer-events:none}
-    .character:hover::before,.comic:hover::before{opacity:1;transform:translateX(130%);transition:transform .85s ease,opacity .25s}
+    .character-info{position:absolute;z-index:4;inset:auto 0 0;padding:58px 17px 17px;background:linear-gradient(180deg,transparent 0%,rgba(4,5,8,.12) 24%,rgba(4,5,8,.94) 100%)!important;pointer-events:none}
+    .character-info h3{color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.55)}.character-info span{color:#dce5f2;text-shadow:0 2px 10px rgba(0,0,0,.7)}
+    .comic-cover{position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto;border-radius:18px;overflow:hidden;background:#090a0e}
+    .comic h3{position:absolute;z-index:4;left:0;right:0;bottom:0;margin:0;padding:55px 15px 16px;color:#fff;font-size:.92rem;background:linear-gradient(180deg,transparent,rgba(4,5,8,.94));border-radius:0 0 18px 18px;pointer-events:none}
+    .character:before,.comic:before{content:"";position:absolute;z-index:5;inset:0;border-radius:inherit;background:linear-gradient(115deg,transparent 20%,rgba(255,255,255,.13) 48%,transparent 65%);transform:translate3d(-130%,0,1px);opacity:0;pointer-events:none}
+    .character:hover:before,.comic:hover:before{opacity:1;transform:translate3d(130%,0,1px);transition:transform .85s ease,opacity .25s}
+    .corridor-label{position:absolute;z-index:10;left:18px;right:18px;top:16px;display:flex;justify-content:space-between;gap:10px;align-items:center;color:rgba(230,238,250,.72);font-size:.67rem;letter-spacing:.16em;text-transform:uppercase;pointer-events:none}
+    .corridor-label span:last-child{color:rgba(230,238,250,.42);letter-spacing:.08em}
+    .depth-stage{min-height:540px}.depth-card{position:absolute!important;left:50%;top:50%;width:min(78vw,560px);min-height:300px;margin:0!important;transform-style:preserve-3d;-webkit-transform-style:preserve-3d;will-change:transform,opacity;backface-visibility:hidden}
+    .depth-card .venture-top,.depth-card .service-index{transform:translateZ(24px)}.depth-card h3{transform:translateZ(34px)}.depth-card p,.depth-card .btn{transform:translateZ(18px)}
+    @media(max-width:640px){.corridor-stage,.depth-stage{height:100svh;min-height:540px;border-radius:17px}.corridor-card,.comic{width:178px;border-radius:15px}.character-info{padding:46px 13px 14px}.character-info h3{font-size:1rem}.comic h3{font-size:.84rem;padding:45px 12px 13px}.depth-card{width:calc(100% - 34px);min-height:310px}.corridor-label{left:12px;right:12px;top:12px;font-size:.59rem}}
+    @media(max-width:380px){.corridor-card,.comic{width:168px}.depth-card{width:calc(100% - 28px)}}
     .quick-actions{right:14px!important;bottom:14px!important;max-width:calc(100vw - 28px);gap:3px;padding:4px}
     .quick-actions a{min-height:39px;padding:0 11px;font-size:.73rem}
     .site-footer{padding-bottom:96px!important}
@@ -710,9 +712,6 @@
       .container{width:calc(100% - 32px)}
       .hero{overflow:visible}.hero-visual{min-width:0}
       .portrait-card.flip-card{width:min(100%,390px);aspect-ratio:1.25/1;max-width:calc(100vw - 40px)}
-      .corridor{gap:24px!important;padding-inline:0!important}
-      .corridor-card,.comic{width:82%;max-width:360px;margin-left:0!important;margin-right:auto!important;border-radius:16px}
-      .corridor-card:nth-child(even),.comic:nth-child(even){margin-left:auto!important;margin-right:0!important}
       .character-info{padding:46px 13px 14px}
       .character-info h3{font-size:1rem}
       .comic h3{font-size:.84rem;padding:45px 12px 13px}
@@ -724,7 +723,7 @@
       .footer-bottom{width:100%;display:flex;flex-direction:column;gap:5px}
     }
     @media(max-width:380px){.quick-actions a{padding-inline:9px;font-size:.69rem}.quick-actions{gap:2px}.footer-brand-lockup strong{font-size:.81rem}}
-    @media(prefers-reduced-motion:reduce){#veu-world{display:none}.corridor-card,.comic,.venture,.service-card{will-change:auto!important;transform:none!important;filter:none!important;opacity:1!important}.marquee-track{animation:none!important}}
+    @media(prefers-reduced-motion:reduce){#veu-world{display:none}.corridor-world,.depth-world{transform:none!important}.corridor-card,.comic,.venture,.service-card{will-change:auto!important;filter:none!important;opacity:1!important}.marquee-track{animation:none!important}}
     .webgl-fallback #veu-world{display:none}
     .motion-fallback .corridor-card,.motion-fallback .comic,.motion-fallback .venture,.motion-fallback .service-card{opacity:1;transform:none;filter:none}
 
@@ -1206,31 +1205,35 @@
         gsap.fromTo('.flip-card', {z:-260,rotateY:-18,rotateX:10,scale:.84,opacity:0},
           {z:0,rotateY:0,rotateX:0,scale:1,opacity:1,duration:1.3,ease:'power3.out',clearProps:'transform,opacity'});
       }
-      // Scroll-scrubbed 3D depth-stack for the ecosystem and service cards.
-      gsap.utils.toArray('.ecosystem-grid .venture, .services-grid .service-card').forEach((card,i) => {
-        gsap.fromTo(card,
-          {z:-300, y:100, rotateX:24, rotateY:(i%2 ? 8 : -8), scale:.84, opacity:.22, transformPerspective:1400},
-          {z:70, y:0, rotateX:0, rotateY:0, scale:1, opacity:1, ease:'none',
-            scrollTrigger:{trigger:card,start:'top 94%',end:'center 54%',scrub:.8}},
-        );
-        gsap.to(card,{z:-65,y:-28,rotateX:-7,scale:.96,opacity:.72,ease:'none',
-          scrollTrigger:{trigger:card,start:'center 48%',end:'bottom 12%',scrub:.8}});
-      });
-      // Alternating two-sided 3D runway. Cards remain real anchors and fully clickable.
-      const corridors = gsap.utils.toArray('.corridor');
-      corridors.forEach((corridor) => {
-        const cards = corridor.querySelectorAll('.corridor-card');
-        cards.forEach((card,i) => {
-          const left = i%2===0;
-          gsap.set(card,{transformOrigin:left?'80% 50%':'20% 50%'});
-          gsap.fromTo(card,
-            {x:left?-95:95,z:-460,rotateY:left?26:-26,rotateX:10,scale:.78,filter:'brightness(.38)',opacity:.2},
-            {x:0,z:50,rotateY:0,rotateX:0,scale:1,filter:'brightness(1)',opacity:1,ease:'none',
-             scrollTrigger:{trigger:card,start:'top 96%',end:'center 52%',scrub:1}});
-          gsap.to(card,{x:left?18:-18,z:-130,rotateY:left?-12:12,rotateX:-5,scale:.93,filter:'brightness(.68)',opacity:.72,ease:'none',
-            scrollTrigger:{trigger:card,start:'center 48%',end:'bottom 5%',scrub:1}});
-        });
-      });
+      // Construct real pinned Z-axis worlds. The card anchors stay live/clickable.
+      const makePinnedCorridor=(source,label,mobileOffset,desktopOffset)=>{
+        if(!source)return;const cards=Array.from(source.querySelectorAll('.corridor-card'));if(!cards.length)return;
+        const stage=document.createElement('div');stage.className='corridor-stage';stage.setAttribute('role','region');stage.setAttribute('aria-label',label);
+        const tag=document.createElement('div');tag.className='corridor-label';tag.innerHTML=`<span>${label}</span><span>SCROLL TO FLY THROUGH</span>`;
+        const world=document.createElement('div');world.className='corridor-world';const floor=document.createElement('div');floor.className='corridor-floor';world.appendChild(floor);stage.append(tag,world);source.parentNode.insertBefore(stage,source);
+        cards.forEach((card,i)=>{const left=i%2===0;const side=left?-1:1;const x=side*(mobile?mobileOffset:desktopOffset);world.appendChild(card);gsap.set(card,{x:x,y:0,z:-i*520,xPercent:-50,yPercent:-50,rotateY:left?18:-18,rotateX:0,scale:.92,opacity:.78,transformPerspective:1000,transformOrigin:'50% 50%',filter:'brightness(.72) saturate(.82)'})});
+        source.remove();const depth=Math.max(520,(cards.length-1)*520);
+        const flight=gsap.timeline({scrollTrigger:{trigger:stage,start:'top top',end:'+=3500',scrub:1,pin:stage,anticipatePin:1,invalidateOnRefresh:true}});
+        flight.to(world,{z:depth,duration:1,ease:'none'},0);
+        cards.forEach((card,i)=>{const at=i/Math.max(1,cards.length);flight.to(card,{rotateY:0,rotateX:0,scale:1,opacity:1,filter:'brightness(1) saturate(1)',duration:.11,ease:'none'},at);flight.to(card,{opacity:.25,scale:.86,filter:'brightness(.42)',duration:.10,ease:'none'},Math.min(.9,at+.68/Math.max(1,cards.length)))});
+      };
+      makePinnedCorridor(document.getElementById('characterGrid'),'MEET THE CHARACTERS',150,280);
+      makePinnedCorridor(document.getElementById('comicRail'),'LATEST COMICS',150,280);
+
+      // Ecosystem and services use the same pinned Z-depth camera stack, one frame at a time.
+      const makeDepthStack=(grid,label,distance=2400)=>{
+        if(!grid)return;const cards=Array.from(grid.children);if(!cards.length)return;
+        const stage=document.createElement('div');stage.className='depth-stage';stage.setAttribute('role','region');stage.setAttribute('aria-label',label);
+        const tag=document.createElement('div');tag.className='corridor-label';tag.innerHTML=`<span>${label}</span><span>SCROLL TO EXPLORE</span>`;
+        const world=document.createElement('div');world.className='depth-world';stage.append(tag,world);grid.parentNode.insertBefore(stage,grid);
+        cards.forEach((card,i)=>{card.classList.add('depth-card');world.appendChild(card);gsap.set(card,{xPercent:-50,yPercent:-50,x:i%2?12:-12,y:0,z:-i*620,rotateY:i%2?7:-7,rotateX:10,scale:.84,opacity:.24,transformPerspective:1400,filter:'brightness(.62)'})});grid.remove();
+        const depth=Math.max(620,(cards.length-1)*620);
+        const stack=gsap.timeline({scrollTrigger:{trigger:stage,start:'top top',end:`+=${distance}`,scrub:.8,pin:stage,anticipatePin:1,invalidateOnRefresh:true}});
+        stack.to(world,{z:depth,duration:1,ease:'none'},0);
+        cards.forEach((card,i)=>{const at=i/Math.max(1,cards.length);stack.to(card,{x:0,y:0,z:70,rotateX:0,rotateY:0,scale:1,opacity:1,filter:'brightness(1)',duration:.14,ease:'none'},at);stack.to(card,{z:-90,y:-24,rotateX:-5,scale:.94,opacity:.55,duration:.12,ease:'none'},Math.min(.9,at+.62/Math.max(1,cards.length)))});
+      };
+      makeDepthStack(document.querySelector('.ecosystem-grid'),'THE VEU ECOSYSTEM',2400);
+      makeDepthStack(document.querySelector('.services-grid'),'WHAT VEU BUILDS',2400);
       // Deep parallax of the major sections and title typography.
       gsap.utils.toArray('.section-head h2').forEach(el => gsap.fromTo(el,
         {z:-110,rotateX:12, y:35,opacity:.35},
