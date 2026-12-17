@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#06070c">
+  <meta name="theme-color" content="#040508">
   <meta name="color-scheme" content="dark">
 
   <title>VEU | Salauddin — Custom Websites, Android Apps, ERP &amp; AI Tools</title>
@@ -39,7 +39,7 @@
   <link rel="shortcut icon" type="image/jpeg" href="./logo.jpg">
   <link rel="apple-touch-icon" href="./logo.jpg">
 
-  <!-- Fast Preconnects & Critical Image Preloads -->
+  <!-- High-Priority Preconnects & Critical Preloads -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preconnect" href="https://i.ibb.co" crossorigin>
@@ -47,6 +47,9 @@
   <link rel="preload" as="image" href="./logo.jpg">
   <link rel="preload" as="image" href="./brand-card.png">
   <link rel="preload" as="image" href="./profile.png">
+  <link rel="preload" as="image" href="https://i.ibb.co/ns9MKD60/1000061764.png">
+  <link rel="preload" as="image" href="https://i.ibb.co/wZyh6DRp/1000060882.jpg">
+  <link rel="preload" as="image" href="https://i.ibb.co/Rpj1TfVh/1000059992.jpg">
 
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 
@@ -258,20 +261,20 @@
 
   <style>
     :root {
-      --bg: #06070c;
-      --bg-deep: #090c14;
-      --glass: rgba(18, 22, 32, 0.78);
-      --line: rgba(216, 228, 248, 0.13);
-      --line-strong: rgba(230, 240, 255, 0.28);
+      --bg: #040508;
+      --bg-studio: #080b12;
+      --surface: rgba(17, 20, 29, 0.78);
+      --line: rgba(218, 230, 248, 0.12);
+      --line-strong: rgba(232, 241, 255, 0.26);
       --text: #f7f9fc;
-      --muted: #9da8bc;
-      --silver: #dde5f2;
-      --chrome-grad: linear-gradient(118deg, #ffffff 0%, #cdd7e6 42%, #f8faff 58%, #8e9cb2 100%);
+      --muted: #98a3b8;
+      --silver: #dfe6f2;
+      --chrome-grad: linear-gradient(118deg, #ffffff 0%, #cdd7e8 42%, #f8faff 58%, #8b98ae 100%);
       --display: "Space Grotesk", system-ui, -apple-system, sans-serif;
       --body: "Inter", system-ui, -apple-system, sans-serif;
       --radius-lg: 24px;
       --radius-md: 18px;
-      --shadow-deep: 0 26px 72px rgba(0, 0, 0, 0.56);
+      --shadow-deep: 0 28px 72px rgba(0, 0, 0, 0.58);
     }
 
     *, *::before, *::after {
@@ -288,11 +291,6 @@
     body {
       margin: 0;
       background-color: var(--bg);
-      background-image:
-        radial-gradient(ellipse 90% 44% at 50% 0%, rgba(132, 160, 218, 0.17), transparent 62%),
-        radial-gradient(ellipse 64% 42% at 88% 34%, rgba(102, 126, 184, 0.11), transparent 64%),
-        radial-gradient(ellipse 58% 42% at 10% 74%, rgba(145, 168, 215, 0.09), transparent 64%),
-        linear-gradient(180deg, #070912 0%, #06070c 46%, #090c16 100%);
       color: var(--text);
       font-family: var(--body);
       line-height: 1.6;
@@ -332,14 +330,56 @@
       margin-inline: auto;
     }
 
-    /* Ambient Studio Starlight Canvas */
-    #veu-bg {
+    /* =====================================================================
+       PREMIUM GRID-FREE OBSIDIAN STUDIO ATMOSPHERE (NO BLENDER WIREFRAME!)
+       ===================================================================== */
+    .studio-backdrop {
       position: fixed;
       inset: 0;
-      width: 100%;
-      height: 100%;
       z-index: 0;
       pointer-events: none;
+      overflow: hidden;
+      background:
+        radial-gradient(ellipse 90% 48% at 50% -6%, rgba(126, 152, 214, 0.16), transparent 62%),
+        radial-gradient(ellipse 64% 46% at 88% 36%, rgba(92, 118, 178, 0.11), transparent 64%),
+        radial-gradient(ellipse 60% 48% at 10% 78%, rgba(140, 162, 210, 0.08), transparent 66%),
+        linear-gradient(180deg, #06080f 0%, #040508 48%, #070911 100%);
+    }
+
+    .studio-orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(88px);
+      opacity: 0.42;
+      will-change: transform;
+    }
+
+    .studio-orb-a {
+      width: min(560px, 75vw);
+      height: min(560px, 75vw);
+      top: -12%;
+      right: -10%;
+      background: radial-gradient(circle, rgba(164, 192, 245, 0.24), transparent 70%);
+      animation: orb-drift-a 22s ease-in-out infinite alternate;
+    }
+
+    .studio-orb-b {
+      width: min(500px, 70vw);
+      height: min(500px, 70vw);
+      bottom: 8%;
+      left: -14%;
+      background: radial-gradient(circle, rgba(112, 138, 198, 0.2), transparent 70%);
+      animation: orb-drift-b 26s ease-in-out infinite alternate;
+    }
+
+    @keyframes orb-drift-a {
+      0% { transform: translate3d(0, 0, 0) scale(1); }
+      100% { transform: translate3d(-44px, 38px, 0) scale(1.08); }
+    }
+
+    @keyframes orb-drift-b {
+      0% { transform: translate3d(0, 0, 0) scale(1); }
+      100% { transform: translate3d(48px, -32px, 0) scale(1.1); }
     }
 
     .page-shell {
@@ -355,7 +395,7 @@
       right: 0;
       height: 2px;
       z-index: 100;
-      background: rgba(255, 255, 255, 0.05);
+      background: rgba(255, 255, 255, 0.04);
       pointer-events: none;
     }
 
@@ -365,8 +405,23 @@
       height: 100%;
       transform: scaleX(0);
       transform-origin: left center;
-      background: linear-gradient(90deg, #7485a3 0%, #ffffff 55%, #bcc9df 100%);
-      box-shadow: 0 0 14px rgba(235, 243, 255, 0.8);
+      background: linear-gradient(90deg, #6e80a0 0%, #ffffff 55%, #bcc9df 100%);
+      box-shadow: 0 0 14px rgba(235, 243, 255, 0.78);
+    }
+
+    /* Scroll Reveal Motion (Progressive Enhancement — Always Visible Fallback) */
+    .reveal-item {
+      transition: transform 0.75s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.65s ease;
+    }
+
+    html.js-anim .reveal-item:not(.is-in) {
+      opacity: 0;
+      transform: translate3d(0, 28px, 0);
+    }
+
+    html.js-anim .reveal-item.is-in {
+      opacity: 1;
+      transform: translate3d(0, 0, 0);
     }
 
     /* Navigation */
@@ -374,7 +429,7 @@
       position: sticky;
       top: 0;
       z-index: 60;
-      background: rgba(7, 9, 16, 0.76);
+      background: rgba(6, 8, 14, 0.76);
       backdrop-filter: blur(22px) saturate(160%);
       -webkit-backdrop-filter: blur(22px) saturate(160%);
       border-bottom: 1px solid var(--line);
@@ -547,19 +602,21 @@
       grid-template-columns: 1.12fr 0.88fr;
       align-items: center;
       gap: 52px;
-      padding: 76px 0 84px;
+      padding: 74px 0 84px;
     }
 
-    .hero-glow {
-      position: absolute;
-      width: min(700px, 94vw);
-      height: 480px;
-      right: -8%;
-      top: 0;
-      background: radial-gradient(ellipse at center, rgba(168, 194, 240, 0.17), transparent 68%);
-      filter: blur(36px);
-      pointer-events: none;
-      z-index: -1;
+    .hero-content > * {
+      animation: hero-enter 0.8s cubic-bezier(0.16, 1, 0.3, 1) both;
+    }
+
+    .hero-content > *:nth-child(2) { animation-delay: 0.08s; }
+    .hero-content > *:nth-child(3) { animation-delay: 0.16s; }
+    .hero-content > *:nth-child(4) { animation-delay: 0.22s; }
+    .hero-content > *:nth-child(5) { animation-delay: 0.28s; }
+
+    @keyframes hero-enter {
+      from { opacity: 0; transform: translate3d(0, 22px, 0); }
+      to { opacity: 1; transform: translate3d(0, 0, 0); }
     }
 
     .status {
@@ -650,6 +707,7 @@
       display: flex;
       justify-content: center;
       perspective: 1200px;
+      animation: hero-enter 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.14s both;
     }
 
     .flip-card {
@@ -671,8 +729,8 @@
       border-radius: 26px;
       overflow: hidden;
       border: 1px solid rgba(232, 240, 252, 0.36);
-      background: #06070c;
-      box-shadow: 0 32px 84px rgba(0, 0, 0, 0.68), 0 0 44px rgba(145, 174, 226, 0.1), inset 0 1px 0 rgba(255, 255, 255, 0.24);
+      background: #05060a;
+      box-shadow: 0 32px 84px rgba(0, 0, 0, 0.68), 0 0 46px rgba(145, 174, 226, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.24);
       transform: rotateY(0deg) scale(1);
       will-change: transform;
     }
@@ -819,10 +877,10 @@
     /* Glass Cards Shared Styling */
     .glass-card {
       position: relative;
-      background: linear-gradient(150deg, rgba(24, 29, 42, 0.86) 0%, rgba(11, 13, 20, 0.92) 100%);
-      border: 1px solid rgba(224, 234, 248, 0.18);
+      background: linear-gradient(150deg, rgba(22, 27, 40, 0.84) 0%, rgba(10, 12, 19, 0.92) 100%);
+      border: 1px solid rgba(224, 234, 248, 0.16);
       border-radius: var(--radius-lg);
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.15), var(--shadow-deep);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14), var(--shadow-deep);
       backdrop-filter: blur(18px);
       -webkit-backdrop-filter: blur(18px);
       overflow: hidden;
@@ -972,151 +1030,236 @@
     }
 
     /* =====================================================================
-       FULL-SCREEN EDGE-TO-EDGE 3D CINEMA CORRIDOR
-       (ZERO BOX / ZERO BORDER / ZERO EMPTY TOP-BOTTOM GAPS)
+       ORIGINAL COMICS — PREMIUM GRID-FREE CENTER-STAGE 3D SHOWCASE
+       - ZERO Blender square grid lines
+       - Smooth side-to-center kinetic 3D entrance & opposite-side exit
+       - Wide clean spacing (posters never stick together)
+       - Animated Comic Title directly underneath each poster
+       - Zero-glitch pre-decoded fast image loading
        ===================================================================== */
-    .cinema-section {
+    .showcase-section {
       position: relative;
       padding: 0;
       border-top: 1px solid var(--line);
-      background: transparent;
     }
 
-    .corridor-track {
+    .showcase-track {
       position: relative;
       width: 100%;
-      height: 430svh;
+      height: 540svh;
     }
 
-    .corridor-stage {
+    .showcase-stage {
       position: sticky;
       top: 0;
       width: 100%;
       height: 100vh;
       height: 100svh;
       overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 78px 0 max(72px, calc(env(safe-area-inset-bottom) + 64px));
       background:
-        radial-gradient(ellipse 80% 52% at 50% 44%, rgba(126, 156, 224, 0.22) 0%, rgba(24, 32, 54, 0.44) 44%, rgba(6, 7, 12, 0.96) 100%);
+        radial-gradient(ellipse 68% 44% at 50% 42%, rgba(124, 154, 224, 0.2), rgba(20, 28, 48, 0.28) 46%, rgba(4, 5, 8, 0.96) 88%),
+        linear-gradient(180deg, rgba(4, 5, 8, 0.96) 0%, rgba(8, 11, 20, 0.92) 52%, rgba(4, 5, 8, 0.98) 100%);
       touch-action: pan-y;
     }
 
-    /* Seamless Top & Bottom Atmospheric Feathering (No Hard Box Seam) */
-    .corridor-stage::before {
-      content: "";
+    /* Luxury Soft Studio Spotlight & Glossy Dark Pedestal Reflection (ZERO GRID LINES!) */
+    .stage-atmosphere {
       position: absolute;
       inset: 0;
-      z-index: 18;
-      pointer-events: none;
-      background:
-        linear-gradient(180deg, rgba(6, 7, 12, 0.82) 0%, rgba(6, 7, 12, 0) 20%, rgba(6, 7, 12, 0) 80%, rgba(6, 7, 12, 0.92) 100%);
-    }
-
-    .corridor-floor-canvas {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
       pointer-events: none;
       z-index: 1;
+      overflow: hidden;
     }
 
-    /* Integrated Floating Stage Header (Zero Wasted Space) */
-    .cinema-stage-head {
+    .stage-beam {
       position: absolute;
-      top: 82px;
+      left: 50%;
+      top: -14%;
+      width: min(760px, 120vw);
+      height: 78%;
+      transform: translateX(-50%);
+      background: conic-gradient(from 180deg at 50% 0%, transparent 142deg, rgba(190, 212, 255, 0.14) 172deg, rgba(235, 244, 255, 0.22) 180deg, rgba(190, 212, 255, 0.14) 188deg, transparent 218deg);
+      filter: blur(28px);
+      opacity: 0.75;
+    }
+
+    .stage-pedestal-glow {
+      position: absolute;
+      left: 50%;
+      bottom: 18%;
+      width: min(560px, 86vw);
+      height: 140px;
+      transform: translateX(-50%);
+      border-radius: 50%;
+      background: radial-gradient(ellipse at center, rgba(178, 204, 250, 0.24) 0%, rgba(102, 132, 198, 0.1) 46%, transparent 74%);
+      filter: blur(22px);
+    }
+
+    .stage-floor-horizon {
+      position: absolute;
       left: 0;
       right: 0;
-      z-index: 24;
-      pointer-events: none;
+      bottom: 0;
+      height: 30%;
+      background: linear-gradient(180deg, rgba(22, 28, 44, 0) 0%, rgba(14, 18, 30, 0.55) 38%, rgba(4, 5, 8, 0.95) 100%);
+      border-top: 1px solid rgba(205, 222, 250, 0.06);
     }
 
-    .cinema-stage-head-inner {
+    /* Stage Header */
+    .showcase-head {
+      position: relative;
+      z-index: 25;
+    }
+
+    .showcase-head-inner {
       display: flex;
       align-items: flex-end;
       justify-content: space-between;
-      gap: 16px;
+      gap: 14px;
       flex-wrap: wrap;
     }
 
-    .cinema-stage-head .kicker {
+    .showcase-head .kicker {
       margin-bottom: 4px;
       font-size: 0.72rem;
     }
 
-    .cinema-stage-head h2 {
-      font-size: clamp(1.65rem, 3.6vw, 2.75rem);
+    .showcase-head h2 {
+      font-size: clamp(1.55rem, 3.2vw, 2.55rem);
       line-height: 1.06;
-      text-shadow: 0 8px 32px rgba(0, 0, 0, 0.7);
     }
 
-    .cinema-stage-link {
-      pointer-events: auto;
+    .showcase-head-right {
       display: inline-flex;
       align-items: center;
-      gap: 7px;
-      padding: 8px 15px;
+      gap: 10px;
+    }
+
+    .stage-counter {
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(226, 236, 252, 0.2);
+      background: rgba(10, 13, 22, 0.72);
+      backdrop-filter: blur(12px);
+      font-family: var(--display);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: #e6eefb;
+    }
+
+    .stage-visit-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 14px;
       border-radius: 999px;
       border: 1px solid rgba(230, 240, 255, 0.24);
-      background: rgba(10, 12, 20, 0.68);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-      font-size: 0.82rem;
+      background: rgba(255, 255, 255, 0.06);
+      backdrop-filter: blur(12px);
+      font-size: 0.8rem;
       font-weight: 600;
-      color: #f3f7fd;
-      transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+      color: #f6f9fe;
+      transition: background 0.2s ease, border-color 0.2s ease;
     }
 
-    .cinema-stage-link:hover {
+    .stage-visit-btn:hover {
       background: rgba(255, 255, 255, 0.14);
-      border-color: rgba(255, 255, 255, 0.5);
-      transform: translateY(-1px);
+      border-color: rgba(255, 255, 255, 0.45);
     }
 
-    /* Full-Screen 3D Cards Layer */
-    .corridor-cards-layer {
+    /* Center-Stage 3D Arena */
+    .showcase-arena {
+      position: relative;
+      z-index: 15;
+      flex: 1;
+      width: 100%;
+      min-height: 0;
+      perspective: 1300px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Individual Comic Unit (Poster + Animated Title Directly Underneath) */
+    .comic-unit {
       position: absolute;
-      inset: 0;
-      z-index: 10;
-      perspective: 1200px;
+      left: 50%;
+      top: 50%;
+      width: clamp(212px, 24vw, 315px);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      transform-origin: center center;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      will-change: transform, opacity;
       pointer-events: none;
     }
 
-    /* Cinema-Grade Standing Comic Posters (Pure Unobstructed Cover Art) */
-    .poster-card {
-      position: absolute;
-      left: 50%;
-      top: 53%;
-      width: clamp(200px, 21vw, 310px);
-      aspect-ratio: 2 / 3;
+    .comic-poster-link {
+      position: relative;
       display: block;
-      border-radius: 18px;
+      width: 100%;
+      aspect-ratio: 2 / 3;
+      border-radius: 20px;
       overflow: hidden;
-      border: 1px solid rgba(238, 245, 255, 0.34);
-      background: linear-gradient(110deg, #101420 25%, #1d2438 50%, #101420 75%);
-      background-size: 200% 100%;
-      animation: poster-shimmer 1.8s linear infinite;
+      background: linear-gradient(155deg, #121725 0%, #090b12 100%);
+      border: 1px solid rgba(235, 243, 255, 0.34);
       box-shadow:
-        0 34px 80px rgba(0, 0, 0, 0.78),
-        0 0 36px rgba(135, 168, 232, 0.15),
-        inset 0 1px 0 rgba(255, 255, 255, 0.28);
-      text-decoration: none;
-      color: #ffffff;
-      transform-origin: center center;
-      will-change: transform, opacity;
-      pointer-events: auto;
+        0 34px 76px rgba(0, 0, 0, 0.82),
+        0 0 42px rgba(145, 178, 238, 0.16),
+        inset 0 1px 0 rgba(255, 255, 255, 0.3);
+      transform: translateZ(0);
     }
 
-    .poster-card.is-loaded {
-      animation: none;
-      background: #0a0c12;
+    /* Clean Non-Glitchy Placeholder Emblem While Image Decodes */
+    .poster-placeholder {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 20px;
+      background: radial-gradient(circle at 50% 35%, rgba(130, 160, 220, 0.16), rgba(9, 11, 18, 0.96) 72%);
+      transition: opacity 0.26s ease;
     }
 
-    @keyframes poster-shimmer {
-      0% { background-position: 200% 0; }
-      100% { background-position: -200% 0; }
+    .poster-placeholder-badge {
+      width: 44px;
+      height: 44px;
+      border-radius: 13px;
+      border: 1px solid rgba(225, 236, 252, 0.25);
+      background: rgba(255, 255, 255, 0.05);
+      display: grid;
+      place-items: center;
+      font-family: var(--display);
+      font-weight: 700;
+      font-size: 0.82rem;
+      letter-spacing: 0.12em;
+      color: #dbe5f5;
     }
 
-    .poster-card img {
+    .poster-placeholder-label {
+      font-family: var(--display);
+      font-size: 0.82rem;
+      color: #9ba8c0;
+      line-height: 1.3;
+    }
+
+    .comic-poster-link.is-ready .poster-placeholder {
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .comic-poster-link img {
       position: absolute;
       inset: 0;
       width: 100%;
@@ -1124,134 +1267,191 @@
       object-fit: cover;
       object-position: center top;
       opacity: 0;
-      transition: opacity 0.34s ease, transform 0.45s ease;
+      transition: opacity 0.26s ease, transform 0.45s cubic-bezier(0.2, 0.8, 0.2, 1);
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
     }
 
-    .poster-card.is-loaded img {
+    .comic-poster-link.is-ready img {
       opacity: 1;
     }
 
-    .poster-card:hover img {
+    .comic-poster-link:hover img {
       transform: scale(1.035);
     }
 
-    /* Subtle top glass specular rim on poster */
-    .poster-card::after {
+    /* Subtle Specular Chrome Rim Over Poster */
+    .comic-poster-link::after {
       content: "";
       position: absolute;
       inset: 0;
       pointer-events: none;
-      background: linear-gradient(135deg, rgba(255, 255, 255, 0.16) 0%, transparent 32%, transparent 78%, rgba(0, 0, 0, 0.22) 100%);
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.18) 0%, transparent 32%, transparent 82%, rgba(0, 0, 0, 0.22) 100%);
     }
 
-    /* Sleek Bottom Active Comic Spotlight Pill (No Text Over Poster Art!) */
-    .cinema-spotlight-bar {
-      position: absolute;
-      left: 50%;
-      bottom: max(74px, calc(env(safe-area-inset-bottom) + 66px));
-      transform: translateX(-50%);
-      z-index: 24;
-      display: inline-flex;
+    /* Animated Comic Name & Details Directly Underneath Its Own Banner */
+    .comic-meta {
+      margin-top: 16px;
+      width: 118%;
+      display: flex;
+      flex-direction: column;
       align-items: center;
-      gap: 12px;
-      max-width: calc(100vw - 32px);
-      padding: 9px 18px;
-      border-radius: 999px;
-      border: 1px solid rgba(232, 242, 255, 0.22);
-      background: rgba(9, 12, 20, 0.72);
-      backdrop-filter: blur(18px) saturate(160%);
-      -webkit-backdrop-filter: blur(18px) saturate(160%);
-      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.55);
-      pointer-events: auto;
-      transition: border-color 0.2s ease, background 0.2s ease;
+      gap: 4px;
+      will-change: transform, opacity;
     }
 
-    .cinema-spotlight-bar:hover {
-      border-color: rgba(255, 255, 255, 0.45);
-      background: rgba(16, 20, 32, 0.84);
-    }
-
-    .cinema-spotlight-index {
-      font-family: var(--display);
-      font-size: 0.74rem;
+    .comic-issue-tag {
+      font-size: 0.68rem;
       font-weight: 700;
-      letter-spacing: 0.08em;
-      color: #a9b8d4;
-      flex: none;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: #a8b9d8;
     }
 
-    .cinema-spotlight-title {
+    .comic-title {
       font-family: var(--display);
-      font-size: 0.88rem;
-      font-weight: 600;
+      font-size: clamp(1.02rem, 2.2vw, 1.34rem);
+      font-weight: 700;
+      line-height: 1.22;
       color: #ffffff;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-      max-width: 56vw;
+      text-shadow: 0 6px 24px rgba(0, 0, 0, 0.72);
     }
 
-    .cinema-spotlight-cta {
+    .comic-title-bar {
+      width: 54px;
+      height: 2px;
+      margin-top: 4px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, transparent, #ffffff, transparent);
+      transform-origin: center center;
+      will-change: transform;
+    }
+
+    .comic-read-hint {
+      margin-top: 2px;
       font-size: 0.74rem;
-      font-weight: 600;
-      color: #c8d6ee;
-      white-space: nowrap;
+      font-weight: 500;
+      color: #9ba7be;
+    }
+
+    /* Bottom Navigation Controls & Smooth Progress Bar */
+    .showcase-controls {
+      position: relative;
+      z-index: 25;
+    }
+
+    .showcase-controls-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      max-width: 520px;
+      margin-inline: auto;
+    }
+
+    .stage-nav-btn {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      border: 1px solid rgba(230, 240, 255, 0.26);
+      background: rgba(12, 16, 26, 0.78);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      color: #f4f7fd;
+      display: grid;
+      place-items: center;
+      cursor: pointer;
       flex: none;
+      transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .stage-nav-btn:hover {
+      background: rgba(255, 255, 255, 0.14);
+      border-color: rgba(255, 255, 255, 0.55);
+      transform: scale(1.06);
+    }
+
+    .stage-nav-btn:active {
+      transform: scale(0.94);
+    }
+
+    .stage-nav-btn svg {
+      width: 18px;
+      height: 18px;
+    }
+
+    .stage-rail {
+      flex: 1;
+      height: 4px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.12);
+      overflow: hidden;
+    }
+
+    .stage-rail-fill {
+      height: 100%;
+      width: 100%;
+      transform: scaleX(0.04);
+      transform-origin: left center;
+      background: linear-gradient(90deg, #8ba2cc, #ffffff);
+      box-shadow: 0 0 12px rgba(225, 238, 255, 0.75);
+      will-change: transform;
     }
 
     /* Reduced-Motion Clean Grid Fallback */
-    .corridor-wrapper.grid-mode {
+    .showcase-wrapper.grid-mode {
       padding: 72px 0;
     }
 
-    .corridor-wrapper.grid-mode .corridor-track {
+    .showcase-wrapper.grid-mode .showcase-track {
       height: auto !important;
       width: min(1160px, calc(100% - 32px));
       margin-inline: auto;
     }
 
-    .corridor-wrapper.grid-mode .corridor-stage {
+    .showcase-wrapper.grid-mode .showcase-stage {
       position: relative;
       height: auto;
+      padding: 0;
       background: transparent;
       overflow: visible;
     }
 
-    .corridor-wrapper.grid-mode .corridor-stage::before,
-    .corridor-wrapper.grid-mode .corridor-floor-canvas,
-    .corridor-wrapper.grid-mode .cinema-spotlight-bar {
+    .showcase-wrapper.grid-mode .stage-atmosphere,
+    .showcase-wrapper.grid-mode .showcase-controls {
       display: none;
     }
 
-    .corridor-wrapper.grid-mode .cinema-stage-head {
-      position: relative;
-      top: 0;
+    .showcase-wrapper.grid-mode .showcase-head {
       margin-bottom: 28px;
     }
 
-    .corridor-wrapper.grid-mode .cinema-stage-head .container {
+    .showcase-wrapper.grid-mode .showcase-head .container {
       width: 100%;
     }
 
-    .corridor-wrapper.grid-mode .corridor-cards-layer {
-      position: relative;
+    .showcase-wrapper.grid-mode .showcase-arena {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
-      gap: 14px;
+      grid-template-columns: repeat(auto-fill, minmax(165px, 1fr));
+      gap: 20px;
       perspective: none;
-      pointer-events: auto;
     }
 
-    .corridor-wrapper.grid-mode .poster-card {
+    .showcase-wrapper.grid-mode .comic-unit {
       position: relative;
       left: auto;
       top: auto;
       width: 100%;
       transform: none !important;
       opacity: 1 !important;
-      filter: none !important;
-      z-index: 1 !important;
       visibility: visible !important;
+      pointer-events: auto !important;
+    }
+
+    .showcase-wrapper.grid-mode .comic-meta {
+      width: 100%;
+      opacity: 1 !important;
+      transform: none !important;
     }
 
     /* About */
@@ -1555,7 +1755,7 @@
     /* Footer */
     .site-footer {
       border-top: 1px solid rgba(226, 234, 246, 0.16);
-      background: linear-gradient(180deg, rgba(18, 22, 34, 0.72), rgba(6, 7, 12, 0.98));
+      background: linear-gradient(180deg, rgba(16, 20, 32, 0.72), rgba(4, 5, 8, 0.98));
       padding: 40px 0 110px;
       color: var(--muted);
       font-size: 0.88rem;
@@ -1803,7 +2003,7 @@
         padding: 64px 0;
       }
 
-      .cinema-section {
+      .showcase-section {
         padding: 0;
       }
 
@@ -1845,43 +2045,49 @@
         grid-template-columns: 1fr;
       }
 
-      /* Full-Viewport Mobile 3D Stage Tuning */
-      .corridor-track {
-        height: 390svh;
+      /* Mobile Center-Stage Comics Showcase Tuning */
+      .showcase-track {
+        height: 490svh;
       }
 
-      .cinema-stage-head {
-        top: 78px;
+      .showcase-stage {
+        padding: 74px 0 max(68px, calc(env(safe-area-inset-bottom) + 60px));
       }
 
-      .cinema-stage-head h2 {
-        font-size: 1.65rem;
-      }
-
-      .cinema-stage-link {
-        padding: 6px 12px;
+      .stage-visit-btn {
+        padding: 6px 11px;
         font-size: 0.74rem;
       }
 
-      .poster-card {
-        top: 52%;
-        width: clamp(168px, 47vw, 224px);
-        border-radius: 16px;
+      .stage-counter {
+        padding: 5px 10px;
+        font-size: 0.72rem;
       }
 
-      .cinema-spotlight-bar {
-        bottom: max(72px, calc(env(safe-area-inset-bottom) + 64px));
-        padding: 8px 14px;
-        gap: 9px;
+      .comic-unit {
+        width: min(68vw, 260px);
       }
 
-      .cinema-spotlight-title {
-        font-size: 0.8rem;
-        max-width: 48vw;
+      .comic-poster-link {
+        border-radius: 18px;
       }
 
-      .cinema-spotlight-cta {
-        font-size: 0.7rem;
+      .comic-meta {
+        margin-top: 14px;
+        width: 124%;
+      }
+
+      .comic-title {
+        font-size: 1.06rem;
+      }
+
+      .showcase-controls-inner {
+        max-width: 300px;
+      }
+
+      .stage-nav-btn {
+        width: 38px;
+        height: 38px;
       }
 
       .footer-brand-title {
@@ -1900,8 +2106,8 @@
     }
 
     @media (max-width: 380px) {
-      .poster-card {
-        width: 158px;
+      .comic-unit {
+        width: min(64vw, 224px);
       }
 
       .footer-brand-title {
@@ -1912,15 +2118,18 @@
 
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
-      #veu-bg { display: none; }
+      .studio-orb { animation: none; }
       .marquee-track { animation: none; }
-      .poster-card { animation: none; }
+      .hero-content > *, .hero-visual { animation: none; }
       *, *::before, *::after { transition-duration: 0.01ms !important; }
     }
   </style>
 </head>
 <body>
-  <canvas id="veu-bg" aria-hidden="true"></canvas>
+  <div class="studio-backdrop" aria-hidden="true">
+    <div class="studio-orb studio-orb-a"></div>
+    <div class="studio-orb studio-orb-b"></div>
+  </div>
   <div class="scroll-progress" aria-hidden="true"><span id="scrollProgressBar"></span></div>
 
   <div class="page-shell">
@@ -1947,7 +2156,6 @@
     <main>
       <!-- HERO -->
       <section class="container hero" id="home">
-        <div class="hero-glow" aria-hidden="true"></div>
         <div class="hero-content">
           <span class="status"><span class="status-dot" aria-hidden="true"></span>Founder &amp; Developer — VEU &amp; CCU Studios</span>
           <h1>Building the VEU Ecosystem. <span class="accent">AI, ERP &amp; Original Universes.</span></h1>
@@ -1978,7 +2186,7 @@
       <!-- ECOSYSTEM — MARVEL-STYLE 3D STACKED FRAMES -->
       <section class="section" id="ecosystem">
         <div class="container">
-          <div class="section-head">
+          <div class="section-head reveal-item">
             <div>
               <span class="kicker">Products &amp; ventures</span>
               <h2>The VEU Ecosystem</h2>
@@ -2026,7 +2234,7 @@
       <!-- SERVICES — MARVEL-STYLE 3D STACKED FRAMES -->
       <section class="section" id="services">
         <div class="container">
-          <div class="section-head">
+          <div class="section-head reveal-item">
             <div>
               <span class="kicker">Built for your next move</span>
               <h2>What VEU builds</h2>
@@ -2080,7 +2288,7 @@
       <!-- ABOUT -->
       <section class="section" id="about">
         <div class="container about-grid">
-          <div class="about-text">
+          <div class="about-text reveal-item">
             <span class="kicker">The founder</span>
             <div class="section-head" style="margin-bottom: 22px;">
               <h2>Ideas, built into worlds.</h2>
@@ -2089,7 +2297,7 @@
             <p>From practical business software like ChatVeu and MediVeu ERP to the interconnected stories of the Cosmic Cinematic Universe, VEU is where clean engineering and imagination meet.</p>
           </div>
 
-          <div class="skills-grid">
+          <div class="skills-grid reveal-item">
             <div class="glass-card skill-card">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7Z"/></svg>
               <h3>Founder, VEU</h3>
@@ -2117,7 +2325,7 @@
       <!-- APPS -->
       <section class="section" id="apps">
         <div class="container">
-          <div class="section-head">
+          <div class="section-head reveal-item">
             <div>
               <span class="kicker">Android apps</span>
               <h2>Apps &amp; tools</h2>
@@ -2126,7 +2334,7 @@
           </div>
 
           <div class="apps-list">
-            <article class="glass-card app-card">
+            <article class="glass-card app-card reveal-item">
               <img class="app-icon" src="https://ccu-studios.vercel.app/ccu-logo.png" alt="CCU Studios app icon" width="110" height="110" loading="lazy">
               <div>
                 <h3>CCU Studios</h3>
@@ -2149,7 +2357,7 @@
 
             <p class="app-credit">Created by <a href="#about">Salauddin</a> (also known as Salauddin Saif), founder of VEU &amp; CCU Studios.</p>
 
-            <article class="glass-card app-card">
+            <article class="glass-card app-card reveal-item">
               <img class="app-icon" src="./mediveu-icon.png" alt="MediVeu ERP app icon" width="110" height="110" loading="lazy">
               <div>
                 <h3>MediVeu ERP</h3>
@@ -2172,30 +2380,45 @@
         </div>
       </section>
 
-      <!-- COMICS — FULL-SCREEN EDGE-TO-EDGE 3D CINEMA CORRIDOR (NO BOX, NO GAPS) -->
-      <section class="cinema-section" id="comics">
-        <div class="corridor-wrapper" id="comicsCorridorWrap">
-          <div class="corridor-track" id="comicsTrack">
-            <div class="corridor-stage">
-              <canvas class="corridor-floor-canvas" aria-hidden="true"></canvas>
+      <!-- ORIGINAL COMICS — CENTER-STAGE 3D STUDIO SHOWCASE (NO GRID, WIDE SPACING, ANIMATED TITLES BELOW) -->
+      <section class="showcase-section" id="comics">
+        <div class="showcase-wrapper" id="comicsShowcaseWrap">
+          <div class="showcase-track" id="comicsTrack">
+            <div class="showcase-stage" id="comicsStage">
+              <div class="stage-atmosphere" aria-hidden="true">
+                <div class="stage-beam"></div>
+                <div class="stage-pedestal-glow"></div>
+                <div class="stage-floor-horizon"></div>
+              </div>
 
-              <div class="cinema-stage-head">
-                <div class="container cinema-stage-head-inner">
+              <div class="showcase-head">
+                <div class="container showcase-head-inner">
                   <div>
-                    <span class="kicker">CCU Studios · 23 Issues</span>
-                    <h2>Original Comics</h2>
+                    <span class="kicker">CCU Studios · Original Library</span>
+                    <h2>Featured Comics</h2>
                   </div>
-                  <a class="cinema-stage-link" href="https://ccu-studios.vercel.app/" target="_blank" rel="noopener noreferrer">Read all on CCU Studios <span aria-hidden="true">↗</span></a>
+                  <div class="showcase-head-right">
+                    <span class="stage-counter" id="stageCounter">01 / 23</span>
+                    <a class="stage-visit-btn" href="https://ccu-studios.vercel.app/" target="_blank" rel="noopener noreferrer">Read all <span aria-hidden="true">↗</span></a>
+                  </div>
                 </div>
               </div>
 
-              <div class="corridor-cards-layer" id="comicRail" aria-label="CCU Studios 3D Comics Gallery"></div>
+              <div class="showcase-arena" id="comicRail" aria-label="CCU Studios 3D Comics Showcase"></div>
 
-              <a class="cinema-spotlight-bar" id="cinemaSpotlightBar" href="https://ccu-studios.vercel.app/" target="_blank" rel="noopener noreferrer">
-                <span class="cinema-spotlight-index" id="cinemaSpotlightIndex">01/23</span>
-                <span class="cinema-spotlight-title" id="cinemaSpotlightTitle">ARHAAN — 1985 — Part 4</span>
-                <span class="cinema-spotlight-cta">Read ↗</span>
-              </a>
+              <div class="showcase-controls">
+                <div class="container showcase-controls-inner">
+                  <button class="stage-nav-btn" id="comicPrevBtn" type="button" aria-label="Previous comic">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+                  </button>
+                  <div class="stage-rail" aria-hidden="true">
+                    <div class="stage-rail-fill" id="stageRailFill"></div>
+                  </div>
+                  <button class="stage-nav-btn" id="comicNextBtn" type="button" aria-label="Next comic">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+                  </button>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -2204,18 +2427,18 @@
       <!-- CONNECT -->
       <section class="section" id="connect">
         <div class="container">
-          <div class="section-head">
+          <div class="section-head reveal-item">
             <div>
               <span class="kicker">Connect</span>
               <h2>Find me online</h2>
               <p>Follow for updates on new VEU builds, comics and CCU Studios.</p>
             </div>
           </div>
-          <div class="social-group">
+          <div class="social-group reveal-item">
             <h3>Salauddin</h3>
             <div class="social-grid" id="personalSocial"></div>
           </div>
-          <div class="social-group">
+          <div class="social-group reveal-item">
             <h3>CCU Studios</h3>
             <div class="social-grid" id="studioSocial"></div>
           </div>
@@ -2225,14 +2448,14 @@
       <!-- FAQ -->
       <section class="section" id="faq">
         <div class="container">
-          <div class="section-head">
+          <div class="section-head reveal-item">
             <div>
               <span class="kicker">FAQ</span>
               <h2>Who is Salauddin?</h2>
               <p>Quick facts about Salauddin, VEU and CCU Studios.</p>
             </div>
           </div>
-          <div class="faq">
+          <div class="faq reveal-item">
             <details class="glass-card" open>
               <summary>Who is Salauddin?</summary>
               <p>Salauddin (also known online as Salauddin Saif, @iamsaif.001 on Instagram) is an Indian app developer, comic creator, storyteller and the founder of VEU and CCU Studios, the Cosmic Cinematic Universe.</p>
@@ -2259,7 +2482,7 @@
 
       <!-- FINAL CTA -->
       <section class="container cta-wrap">
-        <div class="glass-card cta-box">
+        <div class="glass-card cta-box reveal-item">
           <span class="kicker">Start a project</span>
           <h2>Let&apos;s create something together.</h2>
           <p>Custom business websites, standalone Android APKs, ERP billing systems and AI tools — engineered to stand out.</p>
@@ -2312,30 +2535,34 @@
     const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
 
+    if (!reducedMotion) {
+      document.documentElement.classList.add('js-anim');
+    }
+
     const comics = [
-      ['ARHAAN — 1985 — Part 4', 'ns9MKD60/1000061764.png'],
-      ['ARHAAN — 1985 — Part 3', 'wZyh6DRp/1000060882.jpg'],
-      ['ARHAAN — 1985 — Part 2', 'Rpj1TfVh/1000059992.jpg'],
-      ['ARHAAN — 1985 — Part 1', 'zHfYx4xy/1000057721.png'],
-      ['Michael – Crack in the Multiverse 2', 'V08pfx9p/1000061705.png'],
-      ['Michael – Crack in the Multiverse 1', 'ynspC92C/1000057284.png'],
-      ['TRIVEXA: Chapter 4', 'GfNCcYTx/1000055718.jpg'],
-      ['TRIVEXA: Chapter 3', 'V0Lc4P3P/1000053995.png'],
-      ['TRIVEXA: Chapter 2', 'BSYxF8V/1000052274.png'],
-      ['TRIVEXA: Chapter 1', '8nj2HQq5/1000046850.png'],
-      ['AEK: The Shadow Entity 1', 'cnp2L8m/1000054649.jpg'],
-      ['ARYAN: The Beast 3', 'yF5ffmHY/1000041866.png'],
-      ['ARYAN: The Beast 2', 'LLrQRFM/1000040851.png'],
-      ['ARYAN: The Beast 1', 'WvR4HghH/1000040618.png'],
-      ['The Alliance – Issue 3', 'YTTbF8DN/1000040273.png'],
-      ['The Alliance – Issue 2', 'rKBkMGCj/1000040013.png'],
-      ['The Alliance – Issue 1', 'tT2HTkSQ/1000039595.png'],
-      ['Orion – The Ascension 2', 'zwbv7nf/1000039259.png'],
-      ['Orion – The Ascension 1', 'DByT7pg/1000039126.png'],
-      ['Michael – The Former Crown 2', '4nxjVFWd/1000038955.png'],
-      ['Michael – The Former Crown 1', 'TD45Y9mm/1000038922.png'],
-      ['Zenith: The Divine Shadow 1', 'zH63LS0P/1000037992.png'],
-      ['Legacy of Saif: Rise 1', 'vCLLVw8Z/1000037440.png']
+      ['ARHAAN — 1985 — Part 4', 'ARHAAN Series', 'ns9MKD60/1000061764.png'],
+      ['ARHAAN — 1985 — Part 3', 'ARHAAN Series', 'wZyh6DRp/1000060882.jpg'],
+      ['ARHAAN — 1985 — Part 2', 'ARHAAN Series', 'Rpj1TfVh/1000059992.jpg'],
+      ['ARHAAN — 1985 — Part 1', 'ARHAAN Series', 'zHfYx4xy/1000057721.png'],
+      ['Michael – Crack in the Multiverse 2', 'Multiverse Arc', 'V08pfx9p/1000061705.png'],
+      ['Michael – Crack in the Multiverse 1', 'Multiverse Arc', 'ynspC92C/1000057284.png'],
+      ['TRIVEXA: Chapter 4', 'TRIVEXA Series', 'GfNCcYTx/1000055718.jpg'],
+      ['TRIVEXA: Chapter 3', 'TRIVEXA Series', 'V0Lc4P3P/1000053995.png'],
+      ['TRIVEXA: Chapter 2', 'TRIVEXA Series', 'BSYxF8V/1000052274.png'],
+      ['TRIVEXA: Chapter 1', 'TRIVEXA Series', '8nj2HQq5/1000046850.png'],
+      ['AEK: The Shadow Entity 1', 'Shadow Saga', 'cnp2L8m/1000054649.jpg'],
+      ['ARYAN: The Beast 3', 'The Beast Saga', 'yF5ffmHY/1000041866.png'],
+      ['ARYAN: The Beast 2', 'The Beast Saga', 'LLrQRFM/1000040851.png'],
+      ['ARYAN: The Beast 1', 'The Beast Saga', 'WvR4HghH/1000040618.png'],
+      ['The Alliance – Issue 3', 'Team-Up Event', 'YTTbF8DN/1000040273.png'],
+      ['The Alliance – Issue 2', 'Team-Up Event', 'rKBkMGCj/1000040013.png'],
+      ['The Alliance – Issue 1', 'Team-Up Event', 'tT2HTkSQ/1000039595.png'],
+      ['Orion – The Ascension 2', 'Cosmic Origin', 'zwbv7nf/1000039259.png'],
+      ['Orion – The Ascension 1', 'Cosmic Origin', 'DByT7pg/1000039126.png'],
+      ['Michael – The Former Crown 2', 'Crown Saga', '4nxjVFWd/1000038955.png'],
+      ['Michael – The Former Crown 1', 'Crown Saga', 'TD45Y9mm/1000038922.png'],
+      ['Zenith: The Divine Shadow 1', 'Divine Shadow', 'zH63LS0P/1000037992.png'],
+      ['Legacy of Saif: Rise 1', 'Origin Issue', 'vCLLVw8Z/1000037440.png']
     ];
 
     const BRAND = {
@@ -2370,26 +2597,93 @@
     const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
     const chevron = '<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>';
 
-    // 1. Render Pure Full-Art Comic Posters (No Overlapping Text Over Cover Logos)
+    // 1. Render Comics Units (Each Poster + Animated Comic Name Directly Underneath)
     const comicContainer = document.getElementById('comicRail');
-    if (comicContainer) {
-      comicContainer.innerHTML = comics.map(([title, imgPath], idx) => `
-        <a class="poster-card" href="https://ccu-studios.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="${esc(title)} — Read on CCU Studios" data-index="${idx}">
-          <img src="${COVER + imgPath}" alt="${esc(title)}" loading="${idx < 8 ? 'eager' : 'lazy'}" decoding="async" width="320" height="480">
-        </a>`).join('');
+    const comicSlots = [];
 
-      comicContainer.querySelectorAll('.poster-card img').forEach(img => {
-        const markLoaded = () => img.closest('.poster-card')?.classList.add('is-loaded');
-        if (img.complete && img.naturalWidth > 0) {
-          markLoaded();
-        } else {
-          img.addEventListener('load', markLoaded, { once: true });
-          img.addEventListener('error', markLoaded, { once: true });
-        }
+    if (comicContainer) {
+      comicContainer.innerHTML = comics.map(([title, series, imgPath], idx) => `
+        <article class="comic-unit" data-index="${idx}">
+          <a class="comic-poster-link" href="https://ccu-studios.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Read ${esc(title)} on CCU Studios">
+            <div class="poster-placeholder" aria-hidden="true">
+              <span class="poster-placeholder-badge">CCU</span>
+              <span class="poster-placeholder-label">${esc(title)}</span>
+            </div>
+            <img data-src="${COVER + imgPath}" alt="${esc(title)}" width="320" height="480" decoding="async">
+          </a>
+          <div class="comic-meta">
+            <span class="comic-issue-tag">${esc(series)} · #${String(idx + 1).padStart(2, '0')}</span>
+            <h3 class="comic-title">${esc(title)}</h3>
+            <span class="comic-title-bar" aria-hidden="true"></span>
+            <span class="comic-read-hint">Tap poster to read ↗</span>
+          </div>
+        </article>`).join('');
+
+      comicContainer.querySelectorAll('.comic-unit').forEach((unit, idx) => {
+        comicSlots.push({
+          unit,
+          poster: unit.querySelector('.comic-poster-link'),
+          img: unit.querySelector('img'),
+          meta: unit.querySelector('.comic-meta'),
+          bar: unit.querySelector('.comic-title-bar'),
+          src: COVER + comics[idx][2],
+          state: 0 // 0=idle, 1=loading, 2=ready
+        });
       });
     }
 
-    // 2. Render Social Links
+    // 2. Priority Zero-Glitch Image Preloader (Loads in Exact Viewing Order, Decodes Before Display)
+    let activeLoads = 0;
+    const MAX_CONCURRENT = 3;
+    let priorityCenter = 0;
+
+    const pickNextSlot = () => {
+      // First check immediate neighborhood of current viewing index
+      const order = [0, 1, -1, 2, -2, 3, 4, 5];
+      for (const offset of order) {
+        const idx = priorityCenter + offset;
+        if (idx >= 0 && idx < comicSlots.length && comicSlots[idx].state === 0) {
+          return comicSlots[idx];
+        }
+      }
+      // Then preload remaining issues sequentially
+      for (let i = 0; i < comicSlots.length; i++) {
+        if (comicSlots[i].state === 0) return comicSlots[i];
+      }
+      return null;
+    };
+
+    const pumpPreloader = () => {
+      while (activeLoads < MAX_CONCURRENT) {
+        const slot = pickNextSlot();
+        if (!slot) break;
+        slot.state = 1;
+        activeLoads++;
+
+        const finish = () => {
+          slot.state = 2;
+          slot.poster.classList.add('is-ready');
+          activeLoads--;
+          pumpPreloader();
+        };
+
+        const img = slot.img;
+        img.addEventListener('load', () => {
+          if (typeof img.decode === 'function') {
+            img.decode().then(finish).catch(finish);
+          } else {
+            finish();
+          }
+        }, { once: true });
+        img.addEventListener('error', finish, { once: true });
+        img.src = slot.src;
+      }
+    };
+
+    // Start fast priority preloading immediately
+    pumpPreloader();
+
+    // 3. Render Social Links
     const renderSocial = list => list.map(([name, handle, slug, url]) => `
       <a class="glass-card social-card" href="${url}" target="_blank" rel="noopener noreferrer">
         <span class="social-logo" style="background:${slug ? BRAND[slug] : '#000'}">${slug
@@ -2403,7 +2697,7 @@
     if (personalEl) personalEl.innerHTML = renderSocial(personalSocial);
     if (studioEl) studioEl.innerHTML = renderSocial(studioSocial);
 
-    // 3. Mobile Nav Drawer
+    // 4. Mobile Nav Drawer
     const menuButton = document.getElementById('menuButton');
     const navLinks = document.getElementById('navLinks');
     if (menuButton && navLinks) {
@@ -2418,7 +2712,7 @@
       }));
     }
 
-    // 4. Bulletproof 2-Stage 3D Founder Flip Card
+    // 5. Bulletproof 2-Stage 3D Founder Flip Card
     const flipBtn = document.getElementById('founderFlipCard');
     const flipStage = document.getElementById('founderFlipStage');
     const flipGlare = document.getElementById('founderFlipGlare');
@@ -2477,7 +2771,23 @@
       });
     }
 
-    // 5. Desktop Cursor Spotlight on Glass Cards
+    // 6. Scroll-Triggered Reveal Observer for Sections
+    if (!reducedMotion && 'IntersectionObserver' in window) {
+      const revealEls = document.querySelectorAll('.reveal-item');
+      const io = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-in');
+            io.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+      revealEls.forEach(el => io.observe(el));
+    } else {
+      document.querySelectorAll('.reveal-item').forEach(el => el.classList.add('is-in'));
+    }
+
+    // 7. Desktop Cursor Spotlight on Glass Cards
     if (finePointer && !reducedMotion) {
       document.querySelectorAll('.glass-card').forEach(card => {
         card.addEventListener('pointermove', e => {
@@ -2488,7 +2798,7 @@
       });
     }
 
-    // 6. Scroll Progress Bar + Marvel-Style Sticky 3D Deck Depth Effect
+    // 8. Scroll Progress Bar + Marvel-Style Sticky 3D Deck Depth
     const progressBar = document.getElementById('scrollProgressBar');
     const decks = Array.from(document.querySelectorAll('[data-depth-deck]')).map(deck => ({
       cards: Array.from(deck.querySelectorAll('.stack-card'))
@@ -2513,313 +2823,189 @@
       });
     };
 
-    // 7. FULL-SCREEN EDGE-TO-EDGE 3D CINEMA CORRIDOR ENGINE (Zero Box, Full Viewport)
-    class FullScreenCorridor3D {
-      constructor(wrapId, trackId, gridId) {
-        this.wrap = document.getElementById(wrapId);
-        this.track = document.getElementById(trackId);
-        this.layer = document.getElementById(gridId);
-        this.spotIndexEl = document.getElementById('cinemaSpotlightIndex');
-        this.spotTitleEl = document.getElementById('cinemaSpotlightTitle');
-        if (!this.wrap || !this.track || !this.layer) return;
+    // 9. CENTER-STAGE 3D SIDE-TO-CENTER SHOWCASE ENGINE (ZERO GLITCH, PURE GPU TRANSFORM/OPACITY)
+    class CenterStageComics {
+      constructor() {
+        this.wrap = document.getElementById('comicsShowcaseWrap');
+        this.track = document.getElementById('comicsTrack');
+        this.stage = document.getElementById('comicsStage');
+        this.counterEl = document.getElementById('stageCounter');
+        this.railFillEl = document.getElementById('stageRailFill');
+        this.prevBtn = document.getElementById('comicPrevBtn');
+        this.nextBtn = document.getElementById('comicNextBtn');
 
-        this.stage = this.track.querySelector('.corridor-stage');
-        this.floorCanvas = this.stage.querySelector('.corridor-floor-canvas');
-        this.ctx = this.floorCanvas ? this.floorCanvas.getContext('2d') : null;
-        this.cards = Array.from(this.layer.querySelectorAll('.poster-card'));
-        this.total = this.cards.length;
-        this.targetProgress = 0;
-        this.currentProgress = 0;
-        this.lastActiveIdx = -1;
+        if (!this.wrap || !this.track || !this.stage || !comicSlots.length) return;
+
+        this.total = comicSlots.length;
+        this.targetPos = 0;
+        this.currentPos = 0;
+        this.activeIdx = 0;
         this.gridMode = reducedMotion;
-        this.preloaded = false;
-        this.motes = [];
 
         if (this.gridMode) {
           this.wrap.classList.add('grid-mode');
+          return;
         }
 
-        this.resizeFloor();
+        // Prev / Next Buttons smoothly scroll to exact comic slot
+        if (this.prevBtn) {
+          this.prevBtn.addEventListener('click', () => this.scrollToIndex(this.activeIdx - 1));
+        }
+        if (this.nextBtn) {
+          this.nextBtn.addEventListener('click', () => this.scrollToIndex(this.activeIdx + 1));
+        }
+
+        // Horizontal Touch Swipe Support Directly on the Stage
+        let touchStartX = 0;
+        let touchStartY = 0;
+        this.stage.addEventListener('touchstart', e => {
+          if (e.touches.length !== 1) return;
+          touchStartX = e.touches[0].clientX;
+          touchStartY = e.touches[0].clientY;
+        }, { passive: true });
+
+        this.stage.addEventListener('touchend', e => {
+          if (!e.changedTouches.length) return;
+          const dx = e.changedTouches[0].clientX - touchStartX;
+          const dy = e.changedTouches[0].clientY - touchStartY;
+          if (Math.abs(dx) > 44 && Math.abs(dx) > Math.abs(dy) * 1.25) {
+            this.scrollToIndex(dx < 0 ? this.activeIdx + 1 : this.activeIdx - 1);
+          }
+        }, { passive: true });
+
+        this.measure();
         this.render(true);
       }
 
-      resizeFloor() {
-        if (!this.floorCanvas || !this.stage) return;
-        const dpr = Math.min(window.devicePixelRatio || 1, 1.75);
-        const w = this.stage.clientWidth || window.innerWidth;
-        const h = this.stage.clientHeight || window.innerHeight;
-        this.floorW = w;
-        this.floorH = h;
-        this.floorCanvas.width = Math.round(w * dpr);
-        this.floorCanvas.height = Math.round(h * dpr);
-        if (this.ctx) this.ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-
-        if (!this.motes.length) {
-          const count = w < 640 ? 34 : 58;
-          for (let i = 0; i < count; i++) {
-            this.motes.push({
-              x: (Math.random() - 0.5) * 1.35,
-              y: (Math.random() - 0.5) * 1.15,
-              z: Math.random() * 4.5,
-              r: 0.7 + Math.random() * 1.4
-            });
-          }
-        }
+      measure() {
+        this.stageW = this.stage.clientWidth || window.innerWidth;
+        this.isMobile = this.stageW < 640;
+        const sampleCard = comicSlots[0]?.unit;
+        this.cardW = sampleCard ? sampleCard.offsetWidth : (this.isMobile ? 240 : 290);
       }
 
-      preloadAll() {
-        if (this.preloaded) return;
-        this.preloaded = true;
-        this.cards.forEach(card => {
-          const img = card.querySelector('img');
-          if (img && img.loading === 'lazy') img.loading = 'eager';
-        });
+      scrollToIndex(idx) {
+        const clamped = Math.max(0, Math.min(this.total - 1, idx));
+        const trackTop = this.track.getBoundingClientRect().top + window.scrollY;
+        const scrollable = Math.max(1, this.track.offsetHeight - this.stage.offsetHeight);
+        const targetY = trackTop + (clamped / Math.max(1, this.total - 1)) * scrollable;
+        window.scrollTo({ top: targetY, behavior: 'smooth' });
       }
 
-      drawEnvironment(camZ) {
-        if (!this.ctx || !this.floorW || !this.floorH) return;
-        const ctx = this.ctx;
-        const w = this.floorW;
-        const h = this.floorH;
-        const cx = w * 0.5;
-        const horizonY = h * 0.48;
-
-        ctx.clearRect(0, 0, w, h);
-
-        // 1. Deep full-viewport studio atmosphere & horizon glow
-        const skyGlow = ctx.createRadialGradient(cx, horizonY, 8, cx, horizonY, Math.max(w, h) * 0.65);
-        skyGlow.addColorStop(0, 'rgba(212, 228, 255, 0.28)');
-        skyGlow.addColorStop(0.24, 'rgba(128, 158, 222, 0.14)');
-        skyGlow.addColorStop(0.56, 'rgba(30, 42, 72, 0.06)');
-        skyGlow.addColorStop(1, 'rgba(6, 7, 12, 0)');
-        ctx.fillStyle = skyGlow;
-        ctx.fillRect(0, 0, w, h);
-
-        // 2. Reflective full-width obsidian floor plane
-        const floorGrad = ctx.createLinearGradient(0, horizonY, 0, h);
-        floorGrad.addColorStop(0, 'rgba(155, 182, 232, 0.14)');
-        floorGrad.addColorStop(0.2, 'rgba(34, 46, 74, 0.16)');
-        floorGrad.addColorStop(1, 'rgba(6, 8, 14, 0.42)');
-        ctx.fillStyle = floorGrad;
-        ctx.fillRect(0, horizonY, w, h - horizonY);
-
-        // 3. Central cinematic runway light cone
-        const cone = ctx.createLinearGradient(cx, horizonY, cx, h);
-        cone.addColorStop(0, 'rgba(232, 242, 255, 0.34)');
-        cone.addColorStop(0.45, 'rgba(155, 184, 235, 0.10)');
-        cone.addColorStop(1, 'rgba(115, 142, 198, 0.015)');
-        ctx.beginPath();
-        ctx.moveTo(cx, horizonY);
-        ctx.lineTo(cx - w * 0.18, h);
-        ctx.lineTo(cx + w * 0.18, h);
-        ctx.closePath();
-        ctx.fillStyle = cone;
-        ctx.fill();
-
-        // 4. Edge-to-edge perspective longitudinal lines radiating from center horizon
-        const rays = [-6, -4.4, -3.1, -2.0, -1.15, -0.52, 0, 0.52, 1.15, 2.0, 3.1, 4.4, 6];
-        rays.forEach(r => {
-          ctx.beginPath();
-          ctx.moveTo(cx, horizonY);
-          ctx.lineTo(cx + r * (w * 0.26), h + 10);
-          if (r === 0) {
-            ctx.strokeStyle = 'rgba(236, 245, 255, 0.44)';
-            ctx.lineWidth = 1.4;
-          } else if (Math.abs(r) <= 1.2) {
-            ctx.strokeStyle = 'rgba(195, 216, 248, 0.21)';
-            ctx.lineWidth = 1;
-          } else {
-            ctx.strokeStyle = 'rgba(165, 190, 228, 0.10)';
-            ctx.lineWidth = 1;
-          }
-          ctx.stroke();
-        });
-
-        // 5. Perspective horizontal floor bars gliding toward camera
-        const numBars = 15;
-        const frac = ((camZ * 1.35) % 1 + 1) % 1;
-        for (let i = 0; i < numBars; i++) {
-          const d = (i + (1 - frac)) / numBars;
-          const t = d * d;
-          const y = horizonY + t * (h - horizonY);
-          const alpha = Math.min(0.28, t * 0.36);
-          ctx.beginPath();
-          ctx.moveTo(0, y);
-          ctx.lineTo(w, y);
-          ctx.strokeStyle = `rgba(196, 216, 248, ${alpha.toFixed(3)})`;
-          ctx.lineWidth = 1;
-          ctx.stroke();
-        }
-
-        // 6. Soft silver horizon flare
-        const flare = ctx.createLinearGradient(cx - w * 0.42, horizonY, cx + w * 0.42, horizonY);
-        flare.addColorStop(0, 'rgba(210, 228, 255, 0)');
-        flare.addColorStop(0.5, 'rgba(235, 244, 255, 0.36)');
-        flare.addColorStop(1, 'rgba(210, 228, 255, 0)');
-        ctx.strokeStyle = flare;
-        ctx.lineWidth = 1.2;
-        ctx.beginPath();
-        ctx.moveTo(cx - w * 0.42, horizonY);
-        ctx.lineTo(cx + w * 0.42, horizonY);
-        ctx.stroke();
-
-        // 7. Full-screen 3D drifting atmospheric dust motes
-        for (let i = 0; i < this.motes.length; i++) {
-          const m = this.motes[i];
-          const mz = (((m.z - camZ * 0.55) % 4.5) + 4.5) % 4.5 + 0.35;
-          const s = 1.35 / mz;
-          const px = cx + m.x * w * 0.55 * s;
-          const py = horizonY + m.y * h * 0.48 * s;
-          if (px < -10 || px > w + 10 || py < -10 || py > h + 10) continue;
-          const a = Math.min(0.52, (1 - mz / 4.85) * 0.62);
-          ctx.fillStyle = `rgba(225, 238, 255, ${a.toFixed(3)})`;
-          ctx.beginPath();
-          ctx.arc(px, py, Math.max(0.6, m.r * s * 0.62), 0, Math.PI * 2);
-          ctx.fill();
-        }
+      // Magnetic center-dwell easing: fast sweep from side, crisp pause at dead center
+      applyMagneticEase(rawIndex) {
+        const base = Math.floor(rawIndex);
+        const u = rawIndex - base;
+        const easedU = u - 0.145 * Math.sin(2 * Math.PI * u);
+        return Math.max(0, Math.min(this.total - 1, base + easedU));
       }
 
       sampleScroll() {
+        if (this.gridMode) return;
         const rect = this.track.getBoundingClientRect();
         const scrollable = Math.max(1, this.track.offsetHeight - this.stage.offsetHeight);
-        if (rect.top < window.innerHeight * 1.8) {
-          this.preloadAll();
+        const rawProgress = Math.max(0, Math.min(1, -rect.top / scrollable));
+        const rawIndex = rawProgress * (this.total - 1);
+        this.targetPos = this.applyMagneticEase(rawIndex);
+
+        const nearest = Math.round(rawIndex);
+        if (nearest !== priorityCenter) {
+          priorityCenter = nearest;
+          pumpPreloader();
         }
-        const raw = -rect.top / scrollable;
-        this.targetProgress = Math.max(0, Math.min(1, raw));
       }
 
       render(force = false) {
         if (this.gridMode) return false;
-        const diff = this.targetProgress - this.currentProgress;
-        if (!force && Math.abs(diff) < 0.0004) return false;
+        const diff = this.targetPos - this.currentPos;
+        if (!force && Math.abs(diff) < 0.0005) return false;
 
-        this.currentProgress = force ? this.targetProgress : this.currentProgress + diff * 0.17;
-        const p = this.currentProgress;
+        this.currentPos = force ? this.targetPos : this.currentPos + diff * 0.17;
+        const pos = this.currentPos;
+        const nearest = Math.max(0, Math.min(this.total - 1, Math.round(pos)));
 
-        const spacing = 0.92;
-        const startOffset = 0.06;
-        const maxCamZ = Math.max(0.1, (this.total - 1) * spacing - 0.55);
-        const camZ = startOffset + p * maxCamZ;
+        if (nearest !== this.activeIdx || force) {
+          this.activeIdx = nearest;
+          if (this.counterEl) {
+            this.counterEl.textContent = `${String(nearest + 1).padStart(2, '0')} / ${String(this.total).padStart(2, '0')}`;
+          }
+        }
 
-        this.drawEnvironment(camZ);
+        if (this.railFillEl) {
+          const fillRatio = (pos + 0.5) / this.total;
+          this.railFillEl.style.transform = `scaleX(${Math.max(0.04, Math.min(1, fillRatio)).toFixed(4)})`;
+        }
 
-        const w = this.floorW || window.innerWidth;
-        const h = this.floorH || window.innerHeight;
-        const isMobile = w < 640;
-        const aisleHalf = isMobile ? w * 0.295 : Math.min(350, w * 0.248);
-        const focal = 1.5;
-
-        let activeIdx = 0;
-        let activeDist = Infinity;
+        // Wide clean spacing so posters NEVER stick together or overlap
+        const spreadX = this.isMobile
+          ? Math.max(this.stageW * 0.94, this.cardW + 96)
+          : Math.max(this.stageW * 0.44, this.cardW + 150);
 
         for (let i = 0; i < this.total; i++) {
-          const card = this.cards[i];
-          const cardZ = i * spacing + 0.24;
-          const dz = cardZ - camZ;
+          const slot = comicSlots[i];
+          const d = i - pos; // +1 = incoming from right, 0 = dead center, -1 = outgoing to left
+          const absD = Math.abs(d);
 
-          const distToFocus = Math.abs(dz - 0.32);
-          if (distToFocus < activeDist) {
-            activeDist = distToFocus;
-            activeIdx = i;
-          }
-
-          if (dz < -0.72 || dz > 5.2) {
-            card.style.opacity = '0';
-            card.style.visibility = 'hidden';
-            card.style.pointerEvents = 'none';
+          if (absD > 1.38) {
+            slot.unit.style.visibility = 'hidden';
+            slot.unit.style.opacity = '0';
+            slot.unit.style.pointerEvents = 'none';
             continue;
           }
 
-          const clampedDz = Math.max(-0.62, dz);
-          const scale = focal / (focal + clampedDz);
-          const side = i % 2 === 0 ? -1 : 1;
+          // Smooth cinematic motion with 4 subtle original kinetic signatures
+          const variant = i % 4;
+          let tx = d * spreadX;
+          let ty = absD * absD * 22;
+          let scale = 1 - Math.min(0.24, absD * 0.21);
+          let rotY = -d * (this.isMobile ? 24 : 30);
+          let rotX = 0;
+          let rotZ = 0;
 
-          // True perspective runway spread: cards rise from vanishing point and glide smoothly past left & right edges
-          const tx = side * aisleHalf * Math.pow(scale, 0.98);
-          const ty = (1 - scale) * -(h * 0.065) + (dz < 0 ? -dz * 22 : 0);
-
-          const baseTilt = side === -1 ? 20 : -20;
-          const nearFactor = Math.max(0, 1 - Math.abs(dz - 0.28) / 1.45);
-          const rotY = baseTilt * (1 - nearFactor * 0.48);
-
-          let opacity = 1;
-          if (dz > 2.65) {
-            opacity = Math.max(0, 1 - (dz - 2.65) / 2.55);
-          } else if (dz < -0.16) {
-            opacity = Math.max(0, 1 - (-0.16 - dz) / 0.54);
+          if (variant === 1) {
+            // Sweeping upward arc into center
+            ty = absD * 34;
+            rotZ = d * 3.8;
+          } else if (variant === 2) {
+            // 3D depth vault rise into center
+            scale = 1 - Math.min(0.28, absD * 0.25);
+            rotX = absD * 9;
+            ty = absD * 14;
+          } else if (variant === 3) {
+            // Editorial reverse-bank glide
+            rotY = -d * (this.isMobile ? 28 : 34);
+            rotZ = -d * 3.2;
+            ty = absD * -14;
           }
 
-          const brightness = dz > 1.1 ? Math.max(0.46, 1 - (dz - 1.1) * 0.16) : 1;
-          const zIndex = Math.max(1, Math.round(500 - dz * 82));
+          // Opacity: crystal crisp at center, cleanly faded on far wings
+          const opacity = this.isMobile
+            ? Math.max(0, 1 - absD * 1.05)
+            : Math.max(0, 1 - Math.pow(absD, 1.35) * 0.72);
 
-          card.style.visibility = 'visible';
-          card.style.opacity = opacity.toFixed(3);
-          card.style.zIndex = String(zIndex);
-          card.style.pointerEvents = opacity > 0.35 ? 'auto' : 'none';
-          card.style.filter = brightness < 0.98 ? `brightness(${brightness.toFixed(2)})` : 'none';
-          card.style.transform = `translate3d(calc(-50% + ${tx.toFixed(1)}px), calc(-50% + ${ty.toFixed(1)}px), 0) scale(${scale.toFixed(4)}) rotateY(${rotY.toFixed(1)}deg)`;
+          const zIndex = Math.round(40 - absD * 20);
+
+          slot.unit.style.visibility = 'visible';
+          slot.unit.style.opacity = opacity.toFixed(3);
+          slot.unit.style.zIndex = String(zIndex);
+          slot.unit.style.pointerEvents = absD < 0.35 ? 'auto' : 'none';
+          slot.unit.style.transform = `translate3d(calc(-50% + ${tx.toFixed(1)}px), calc(-50% + ${ty.toFixed(1)}px), 0) scale(${scale.toFixed(4)}) rotateY(${rotY.toFixed(1)}deg) rotateX(${rotX.toFixed(1)}deg) rotateZ(${rotZ.toFixed(2)}deg)`;
+
+          // Directly underneath comic: kinetic title slide-up & silver bar reveal
+          const titleFocus = Math.max(0, 1 - absD * 1.75);
+          const titleLift = (1 - titleFocus) * 18;
+          slot.meta.style.opacity = titleFocus.toFixed(3);
+          slot.meta.style.transform = `translate3d(0, ${titleLift.toFixed(1)}px, 0)`;
+          if (slot.bar) {
+            slot.bar.style.transform = `scaleX(${titleFocus.toFixed(3)})`;
+          }
         }
 
-        if (activeIdx !== this.lastActiveIdx && comics[activeIdx]) {
-          this.lastActiveIdx = activeIdx;
-          if (this.spotIndexEl) {
-            this.spotIndexEl.textContent = `${String(activeIdx + 1).padStart(2, '0')}/${String(this.total).padStart(2, '0')}`;
-          }
-          if (this.spotTitleEl) {
-            this.spotTitleEl.textContent = comics[activeIdx][0];
-          }
-        }
-
-        return Math.abs(this.targetProgress - this.currentProgress) >= 0.0004;
+        return Math.abs(this.targetPos - this.currentPos) >= 0.0005;
       }
     }
 
-    const comicCorridor = new FullScreenCorridor3D('comicsCorridorWrap', 'comicsTrack', 'comicRail');
-
-    // 8. Premium Subtle Parallax Chrome Dust Backdrop
-    const bgCanvas = document.getElementById('veu-bg');
-    const bgCtx = bgCanvas && !reducedMotion ? bgCanvas.getContext('2d') : null;
-    let bgW = 0, bgH = 0;
-    const stars = [];
-
-    const initBg = () => {
-      if (!bgCanvas || !bgCtx) return;
-      const dpr = Math.min(window.devicePixelRatio || 1, 1.5);
-      bgW = window.innerWidth;
-      bgH = window.innerHeight;
-      bgCanvas.width = Math.round(bgW * dpr);
-      bgCanvas.height = Math.round(bgH * dpr);
-      bgCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
-
-      if (!stars.length) {
-        const count = bgW < 640 ? 38 : 78;
-        for (let i = 0; i < count; i++) {
-          stars.push({
-            x: Math.random() * bgW,
-            y: Math.random() * bgH,
-            z: 0.25 + Math.random() * 0.9,
-            r: 0.6 + Math.random() * 1.15
-          });
-        }
-      }
-    };
-
-    const drawBg = scrollRatio => {
-      if (!bgCtx || !bgW || !bgH) return;
-      bgCtx.clearRect(0, 0, bgW, bgH);
-
-      bgCtx.fillStyle = 'rgba(212, 226, 248, 0.36)';
-      for (let i = 0; i < stars.length; i++) {
-        const s = stars[i];
-        const y = ((s.y - scrollRatio * 240 * s.z) % bgH + bgH) % bgH;
-        bgCtx.beginPath();
-        bgCtx.arc(s.x, y, s.r, 0, Math.PI * 2);
-        bgCtx.fill();
-      }
-    };
-
-    initBg();
+    const showcase = new CenterStageComics();
 
     // Unified 60fps Scroll Loop
     let rafId = 0;
@@ -2833,12 +3019,11 @@
       }
 
       updateDecks();
-      drawBg(ratio);
 
       let keepAnimating = false;
-      if (comicCorridor && comicCorridor.wrap) {
-        comicCorridor.sampleScroll();
-        if (comicCorridor.render(false)) keepAnimating = true;
+      if (showcase && showcase.wrap) {
+        showcase.sampleScroll();
+        if (showcase.render(false)) keepAnimating = true;
       }
 
       if (keepAnimating) {
@@ -2852,18 +3037,17 @@
 
     window.addEventListener('scroll', scheduleFrame, { passive: true });
     window.addEventListener('resize', () => {
-      initBg();
-      if (comicCorridor && comicCorridor.wrap) {
-        comicCorridor.resizeFloor();
-        comicCorridor.sampleScroll();
-        comicCorridor.render(true);
+      if (showcase && showcase.wrap && !showcase.gridMode) {
+        showcase.measure();
+        showcase.sampleScroll();
+        showcase.render(true);
       }
       scheduleFrame();
     }, { passive: true });
 
-    if (comicCorridor && comicCorridor.wrap) {
-      comicCorridor.sampleScroll();
-      comicCorridor.render(true);
+    if (showcase && showcase.wrap && !showcase.gridMode) {
+      showcase.sampleScroll();
+      showcase.render(true);
     }
     scheduleFrame();
   })();
