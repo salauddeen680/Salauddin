@@ -1,12 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://salauddin-0.vercel.app/</loc>
-    <changefreq>weekly</changefreq>
+    <loc>https://veu01.vercel.app/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://salauddin-0.vercel.app/profile.png</image:loc>
-      <image:title>Salauddin, founder of Veu and CCU Studios</image:title>
+      <image:loc>https://veu01.vercel.app/brand-card.png</image:loc>
+      <image:title>VEU | SALAUDDIN — Official studio brand card</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://veu01.vercel.app/profile.png</image:loc>
+      <image:title>Salauddin, founder of VEU and CCU Studios</image:title>
     </image:image>
   </url>
 </urlset>

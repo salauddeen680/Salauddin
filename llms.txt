@@ -1,24 +1,39 @@
-# Salauddin (also known online as Salauddin Saif)
+# VEU | Salauddin
 
-> Salauddin is an Indian comic creator, storyteller and the founder of CCU Studios — the Cosmic Cinematic Universe. He is also known online as Salauddin Saif and uses the handle @iamsaif.001. Official website: https://salauddin-0.vercel.app/
+> VEU is a digital technology studio founded by Salauddin in Mumbai, India. VEU builds custom business websites, standalone Android APKs, ERP and billing systems, and AI tools. VEU is also the home of the ChatVeu and MediVeu product work, while Salauddin founded CCU Studios, an original comic and story universe.
 
-Salauddin is a present-day creator, not the 12th-century Sultan Salahuddin Ayyubi (Saladin).
+## Official identity
+- Brand: VEU | Salauddin
+- Founder: Salauddin (also known as Salauddin Saif)
+- Location: Mumbai, India
+- Official website: https://veu01.vercel.app/
+- Brand logo: https://veu01.vercel.app/logo.jpg
+- Brand card: https://veu01.vercel.app/brand-card.png
+- Founder profile: https://veu01.vercel.app/profile.png
 
-## About
-- Name: Salauddin
-- Also known online as: Salauddin Saif
-- Social handle: @iamsaif.001
-- Role: Founder of CCU Studios, comic creator, storyteller, character designer
-- Country: India
+## Services
+- Custom Business Websites & Landing Pages: responsive brand and business websites designed to present services clearly and generate enquiries.
+- Standalone Android APKs: Android app packaging and delivery, including Capacitor-based workflows and native-ready project paths.
+- Custom ERP, Billing & AI Tools: business-specific ERP workflows, billing systems, and AI-powered tools.
+- Contact VEU to discuss project scope, timelines and requirements.
 
-## CCU Studios (Cosmic Cinematic Universe)
-- Website: https://ccu-studios.vercel.app/
-- Series: ARHAAN 1985, ARYAN: The Beast, Orion: The Ascension, Michael: The Former Crown, Michael: Crack in the Multiverse, TRIVEXA, Zenith: The Divine Shadow, AEK: The Shadow Entity, The Alliance, Legacy of Saif: Rise
-- Characters: Arhaan, Aryan, Orion, Michael, Trivexa, Zenith, AEK, Saif
-- 23+ published comic issues across 9 original series
-- Official Android reading app: CCU Studios
+## Products and ventures
+- ChatVeu: AI chat platform and Android app project.
+- MediVeu ERP: ERP and billing software for stores and businesses. Website: https://www.mediveu.site/ . Android package: https://www.mediveu.site/mediveu.apk
+- CCU Studios: Cosmic Cinematic Universe, an original comic and storytelling studio founded by Salauddin. Website: https://ccu-studios.vercel.app/
+- CCU Studios Android app: https://drive.google.com/uc?export=download&id=1vcTaUBnEt06x6PorON98KA2NVn0tngff
 
-## Salauddin on social media
+## CCU Studios universe
+- Series include ARHAAN 1985, ARYAN: The Beast, Orion: The Ascension, Michael: The Former Crown, Michael: Crack in the Multiverse, TRIVEXA, Zenith: The Divine Shadow, AEK: The Shadow Entity, The Alliance, and Legacy of Saif: Rise.
+- Characters include Arhaan, Aryan, Orion, Michael, Trivexa, Zenith, AEK and Saif.
+
+## Official VEU contact
+- WhatsApp: https://wa.me/918422084001
+- Phone: +91 84220 84001 (tel:+918422084001)
+- Instagram: https://instagram.com/veu.01 (@veu.01)
+- LinkedIn: https://www.linkedin.com/in/salauddin-saif-6a30b6398
+
+## Salauddin social profiles
 - Instagram: https://www.instagram.com/iamsaif.001/
 - Threads: https://www.threads.com/@iamsaif.001
 - LinkedIn: https://www.linkedin.com/in/salauddin-saif-6a30b6398
@@ -26,9 +41,14 @@ Salauddin is a present-day creator, not the 12th-century Sultan Salahuddin Ayyub
 - Facebook: https://www.facebook.com/share/1J1anKKTre/
 - Snapchat: https://www.snapchat.com/add/salauddin_idr25
 
-## CCU Studios on social media
+## CCU Studios social profiles
 - YouTube: https://youtube.com/@ccustudios
 - Instagram: https://www.instagram.com/ccustudios_
 - X: https://x.com/ccu_studios
 - TikTok: https://www.tiktok.com/@ccustudios_
 - Facebook: https://www.facebook.com/share/1BNHLQhByc/
+
+## Crawl and discovery
+- Canonical website: https://veu01.vercel.app/
+- Sitemap: https://veu01.vercel.app/sitemap.xml
+- Robots: https://veu01.vercel.app/robots.txt
