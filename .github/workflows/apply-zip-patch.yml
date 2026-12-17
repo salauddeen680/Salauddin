@@ -1,0 +1,72 @@
+name: Apply ZIP Patch
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - '*.zip'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  extract-and-apply:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Extract ZIP and apply files
+        run: |
+          set -e
+          shopt -s nullglob
+
+          ZIPS=(*.zip)
+          if [ ${#ZIPS[@]} -eq 0 ]; then
+            echo "No ZIP file found in root."
+            exit 0
+          fi
+
+          for ZIP_FILE in "${ZIPS[@]}"; do
+            echo "Extracting: $ZIP_FILE"
+            TMP_DIR=$(mktemp -d)
+            unzip -oq "$ZIP_FILE" -d "$TMP_DIR"
+
+            rm -rf "$TMP_DIR/__MACOSX"
+            find "$TMP_DIR" -name '.DS_Store' -delete
+
+            ITEMS=("$TMP_DIR"/*)
+            SRC_DIR="$TMP_DIR"
+            if [ ${#ITEMS[@]} -eq 1 ] && [ -d "${ITEMS[0]}" ]; then
+              SRC_DIR="${ITEMS[0]}"
+            fi
+
+            rsync -a \
+              --exclude='.git' \
+              --exclude='.github' \
+              --exclude='__MACOSX' \
+              --exclude='.DS_Store' \
+              "$SRC_DIR/" ./
+
+            rm -f "$ZIP_FILE"
+            rm -rf "$TMP_DIR"
+          done
+
+      - name: Commit and push updated files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+
+          git commit -m "Auto-extract and apply ZIP update"
+          git push origin main
