@@ -1,4 +1,4 @@
-name: Apply ZIP Patch
+name: Apply ZIP Patch & Deploy
 
 on:
   push:
@@ -11,7 +11,7 @@ permissions:
   contents: write
 
 jobs:
-  extract-and-apply:
+  extract-and-deploy:
     if: github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
 
@@ -21,14 +21,14 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Extract ZIP and apply files
+      - name: Extract ZIP if present
         run: |
           set -e
           shopt -s nullglob
 
           ZIPS=(*.zip)
           if [ ${#ZIPS[@]} -eq 0 ]; then
-            echo "No ZIP file found in root."
+            echo "No ZIP file found in root. Skipping extraction and triggering Vercel deploy."
             exit 0
           fi
 
@@ -59,14 +59,27 @@ jobs:
 
       - name: Commit and push updated files
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "${{ github.actor }}"
+          git config user.email "${{ github.actor }}@users.noreply.github.com"
 
           git add -A
           if git diff --cached --quiet; then
-            echo "No changes to commit."
+            echo "No new file changes to commit."
             exit 0
           fi
 
-          git commit -m "Auto-extract and apply ZIP update"
+          git commit -m "Update website files from ZIP"
           git push origin main
+
+      - name: Trigger Vercel Production Deploy
+        env:
+          VERCEL_DEPLOY_HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
+        run: |
+          if [ -n "$VERCEL_DEPLOY_HOOK" ]; then
+            echo "Triggering Vercel deployment..."
+            curl -fsS -X POST "$VERCEL_DEPLOY_HOOK"
+            echo ""
+            echo "Vercel deploy triggered successfully!"
+          else
+            echo "VERCEL_DEPLOY_HOOK secret not set. Skipping hook trigger."
+          fi
