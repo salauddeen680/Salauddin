@@ -4,8 +4,8 @@
   "description": "Digital technology studio founded by Salauddin \u2014 Custom Websites, Standalone Android APKs, MediVeu ERP, ChatVeu and CCU Studios.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#050507",
-  "theme_color": "#050507",
+  "background_color": "#06070b",
+  "theme_color": "#06070b",
   "icons": [
     {
       "src": "./logo.jpg",
