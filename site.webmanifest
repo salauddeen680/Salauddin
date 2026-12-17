@@ -1,10 +1,16 @@
 {
-  "name": "Veu | Salauddin",
-  "short_name": "Veu",
-  "description": "Veu is a tech startup and creative organization founded by Salauddin, building AI, ERP software and original universes.",
+  "name": "VEU | Salauddin",
+  "short_name": "VEU",
+  "description": "VEU is a tech startup and creative organization founded by Salauddin, building AI, ERP software and original universes.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#0a0b10",
-  "theme_color": "#0a0b10",
-  "icons": [{ "src": "/profile.png", "sizes": "1254x1254", "type": "image/png" }]
+  "background_color": "#08080A",
+  "theme_color": "#08080A",
+  "icons": [
+    {
+      "src": "./logo.jpg",
+      "sizes": "860x833",
+      "type": "image/jpeg"
+    }
+  ]
 }

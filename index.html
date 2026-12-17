@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0a0b10">
+  <meta name="theme-color" content="#08080A">
   <meta name="color-scheme" content="dark">
   <title>Veu | AI, ERP Software &amp; CCU Studios — Founded by Salauddin</title>
   <meta name="description" content="Official website of Veu, a tech startup and creative organization founded by Salauddin. Creators of ChatVeu AI, MediVeu ERP billing software, and CCU Studios.">
@@ -30,8 +30,8 @@
   <meta name="twitter:image" content="https://salauddin-0.vercel.app/profile.png">
   <meta name="twitter:image:alt" content="Salauddin, founder of Veu and CCU Studios">
 
-  <link rel="icon" href="./profile.png" type="image/png">
-  <link rel="apple-touch-icon" href="./profile.png">
+  <link rel="icon" href="./logo.jpg" type="image/jpeg">
+  <link rel="apple-touch-icon" href="./logo.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preconnect" href="https://i.ibb.co">
@@ -69,7 +69,7 @@
         "@id": "https://salauddin-0.vercel.app/#veu",
         "name": "Veu",
         "url": "https://salauddin-0.vercel.app/",
-        "logo": "https://salauddin-0.vercel.app/profile.png",
+        "logo": "https://salauddin-0.vercel.app/logo.jpg",
         "description": "A tech startup and creative organization building AI, ERP software and original universes.",
         "founder": { "@id": "https://salauddin-0.vercel.app/#person" },
         "makesOffer": [
@@ -127,8 +127,8 @@
 
   <style>
     :root{
-      --bg:#080b12;--surface:rgba(255,255,255,.055);--surface-2:rgba(255,255,255,.085);--line:rgba(255,255,255,.12);--line-strong:rgba(255,255,255,.22);
-      --text:#f4f5f8;--muted:#a7adbd;--accent:#f5a524;--accent-soft:rgba(245,165,36,.14);
+      --bg:#08080A;--surface:rgba(255,255,255,.045);--surface-2:rgba(255,255,255,.075);--line:rgba(210,218,230,.13);--line-strong:rgba(220,228,238,.28);
+      --text:#F5F7FA;--muted:#A7ADB8;--accent:#DCE2EA;--accent-soft:rgba(220,226,234,.12);
       --display:Sora,system-ui,sans-serif;--body:Inter,system-ui,sans-serif
     }
     *{box-sizing:border-box}
@@ -406,13 +406,65 @@
       .nav-links{background:rgba(10,13,21,.82);backdrop-filter:blur(24px) saturate(165%);-webkit-backdrop-filter:blur(24px) saturate(165%)}
     }
     @media(prefers-reduced-motion:reduce){.skill,.social-card,.faq details,.character,.comic-cover{transition:none}}
+
+    /* VEU chrome system + depth motion */
+    :root{--bg:#08080A;--surface:rgba(255,255,255,.045);--surface-2:rgba(255,255,255,.075);--line:rgba(210,218,230,.13);--line-strong:rgba(220,228,238,.28);--accent:#DCE2EA;--accent-soft:rgba(220,226,234,.12)}
+    body{background:radial-gradient(ellipse at 50% -20%,rgba(170,185,205,.09),transparent 42%),#08080A}
+    .nav{background:rgba(8,8,10,.82)}
+    .brand img{border-color:rgba(230,236,245,.7);box-shadow:0 0 18px rgba(220,226,234,.14)}
+    .btn{position:relative;overflow:hidden;transform:translateZ(0);transition:transform .28s cubic-bezier(.2,.8,.2,1),box-shadow .28s,border-color .28s,background .28s}
+    .btn::after{content:"";position:absolute;inset:-120% auto -120% -45%;width:30%;transform:rotate(24deg);background:linear-gradient(90deg,transparent,rgba(255,255,255,.34),transparent);transition:left .65s}
+    .btn:hover::after{left:130%}
+    .btn:hover{transform:translateY(-3px) perspective(700px) rotateX(2deg);box-shadow:0 14px 34px rgba(0,0,0,.28),inset 0 1px rgba(255,255,255,.18)}
+    .btn-primary{background:linear-gradient(135deg,#f7f9fc,#aeb8c5);color:#101216;border-color:#fff}
+    .btn-primary:hover{background:linear-gradient(135deg,#fff,#c5ced9)}
+    .kicker{color:#c8d0db}
+    .section{border-color:rgba(210,218,230,.12)}
+    .venture,.character,.comic,.social-card,.app-card,.cta{transform-style:preserve-3d;backface-visibility:hidden}
+    .venture,.character,.comic,.social-card{position:relative;transition:transform .38s cubic-bezier(.2,.75,.2,1),border-color .3s,box-shadow .38s;will-change:transform}
+    .venture::before,.character::before,.comic::before,.social-card::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;z-index:2;background:linear-gradient(115deg,transparent 18%,rgba(255,255,255,.15) 48%,transparent 68%);transform:translateX(-120%);transition:transform .75s,opacity .35s}
+    .venture:hover,.character:hover,.comic:hover,.social-card:hover{transform:perspective(900px) translateY(-8px) rotateX(2deg) rotateY(-2deg) translateZ(12px);border-color:rgba(225,233,244,.45);box-shadow:0 22px 48px rgba(0,0,0,.38),0 0 0 1px rgba(255,255,255,.04)}
+    .venture:hover::before,.character:hover::before,.comic:hover::before,.social-card:hover::before{opacity:1;transform:translateX(120%)}
+    .character,.comic{transform-origin:center bottom}
+    .character img,.comic img{transition:transform .5s cubic-bezier(.2,.8,.2,1),filter .5s}
+    .character:hover img,.comic:hover img{transform:translateZ(18px) scale(1.035);filter:contrast(1.04) brightness(1.08)}
+    .hero h1,.hero .status,.hero-lead,.hero .actions,.stats,.section-head{animation:veu-rise .85s both cubic-bezier(.2,.75,.2,1)}
+    .hero h1{animation-delay:.08s}.hero-lead{animation-delay:.16s}.hero .actions{animation-delay:.23s}.stats{animation-delay:.3s}
+    .portrait-card.flip-card{display:block;position:relative;width:min(100%,420px);aspect-ratio:1.28/1;padding:0;border:0;background:transparent;cursor:pointer;perspective:1200px;isolation:isolate;overflow:visible;color:inherit;text-align:inherit}
+    .flip-card-inner{position:absolute;inset:0;display:block;transform-style:preserve-3d;transition:transform .85s cubic-bezier(.2,.75,.2,1);border-radius:25px}
+    .flip-card.is-flipped .flip-card-inner{transform:rotateY(180deg)}
+    .flip-face{position:absolute;inset:0;display:grid;place-items:center;overflow:hidden;border-radius:25px;border:1px solid rgba(225,233,244,.38);background:linear-gradient(145deg,#17191e,#08080a);backface-visibility:hidden;-webkit-backface-visibility:hidden;box-shadow:0 25px 70px rgba(0,0,0,.42),inset 0 1px rgba(255,255,255,.12)}
+    .flip-face::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(120deg,rgba(255,255,255,.12),transparent 32%,transparent 68%,rgba(255,255,255,.06))}
+    .portrait-card.flip-card .flip-face .portrait{width:100%;height:100%;max-width:none;aspect-ratio:auto;object-fit:contain;border:0;border-radius:0;padding:10px}
+    .flip-back{transform:rotateY(180deg)}
+    .flip-hint{position:absolute;z-index:3;right:14px;bottom:14px;display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border:1px solid rgba(235,240,248,.3);border-radius:999px;background:rgba(8,8,10,.82);backdrop-filter:blur(12px);font-size:.78rem;font-weight:600;color:#f3f5f8;box-shadow:0 8px 22px rgba(0,0,0,.28);transition:opacity .25s}
+    .flip-hint-dot{width:7px;height:7px;border-radius:50%;background:#dce2ea;box-shadow:0 0 12px rgba(220,226,234,.8)}
+    .flip-card.is-flipped .flip-hint{opacity:.78}
+    .flip-card:focus-visible{outline:2px solid #e8edf5;outline-offset:7px;border-radius:28px}
+    .flip-card:hover .flip-card-inner{filter:drop-shadow(0 16px 25px rgba(190,205,225,.12))}
+    .site-footer{padding:34px 0 24px;background:linear-gradient(180deg,rgba(255,255,255,.025),rgba(255,255,255,.01));border-top:1px solid rgba(220,226,234,.2)}
+    .footer-inner{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center}
+    .footer-brand-lockup{display:flex;align-items:center;gap:13px}
+    .footer-brand-lockup>img{width:44px;height:44px;object-fit:cover;border-radius:12px;border:1px solid rgba(230,236,245,.5)}
+    .footer-brand-lockup strong{display:block;color:#f3f5f8;letter-spacing:.09em;font-family:var(--display);font-size:.9rem}
+    .footer-brand-lockup div span{display:block;color:var(--muted);font-size:.78rem;margin-top:3px}
+    .footer-contact{display:flex;gap:18px;flex-wrap:wrap;justify-content:flex-end;font-size:.85rem}
+    .footer-contact a{color:#d7dde6;transition:color .2s}.footer-contact a:hover{color:#fff;text-decoration:underline;text-underline-offset:4px}
+    .footer-bottom{grid-column:1/-1;padding-top:18px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:var(--muted);font-size:.8rem}
+    .reveal-3d{opacity:0;transform:perspective(1000px) translateY(42px) translateZ(-70px) rotateX(7deg);transition:opacity .75s ease,transform .85s cubic-bezier(.2,.75,.2,1);transition-delay:var(--reveal-delay,0ms)}
+    .reveal-3d.is-visible{opacity:1;transform:perspective(1000px) translateY(0) translateZ(0) rotateX(0)}
+    @keyframes veu-rise{from{opacity:0;transform:perspective(900px) translateY(24px) translateZ(-35px) rotateX(5deg)}to{opacity:1;transform:translateY(0) translateZ(0) rotateX(0)}}
+    @media(max-width:900px){.portrait-card.flip-card{width:min(100%,360px)}.footer-inner{grid-template-columns:1fr}.footer-contact{justify-content:flex-start}}
+    @media(max-width:520px){.container{width:min(100% - 32px,1160px)}.portrait-card.flip-card{width:min(100%,340px);aspect-ratio:1.16/1}.flip-face .portrait{padding:7px}.footer-contact{gap:12px 18px}.footer-brand-lockup div span{max-width:270px}.reveal-3d{transform:translateY(24px)}}
+    @media(hover:none){.venture:hover,.character:hover,.comic:hover,.social-card:hover{transform:none;box-shadow:none}.venture:active,.character:active,.comic:active,.social-card:active{transform:scale(.985)}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal-3d{opacity:1;transform:none}}
   </style>
 </head>
 <body>
   <header class="nav">
     <div class="container nav-inner">
       <a class="brand" href="#home" aria-label="Veu by Salauddin, home">
-        <img src="./profile.png" alt="" width="36" height="36">
+        <img src="./logo.jpg" alt="" width="36" height="36">
         <span class="brand-name"><span class="brand-veu">Veu</span><span class="brand-divider" aria-hidden="true">|</span><span>Salauddin</span></span>
       </a>
       <button class="menu-button" id="menuButton" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu">
@@ -441,13 +493,17 @@
         </div>
       </div>
       <div class="hero-visual">
-        <div class="portrait-card">
-          <img class="portrait" src="./profile.png" alt="Portrait of Salauddin at sunset by the sea" width="1254" height="1254" fetchpriority="high">
-          <div class="portrait-badge">
-            <img src="https://ccu-studios.vercel.app/ccu-logo.png" alt="" width="42" height="42">
-            <div><strong>Veu</strong><span>Tech &amp; Creative Studio</span></div>
-          </div>
-        </div>
+        <button class="portrait-card flip-card" id="founderFlipCard" type="button" aria-label="Flip founder card to reveal Salauddin's photo" aria-pressed="false">
+          <span class="flip-card-inner">
+            <span class="flip-face flip-front">
+              <img class="portrait" src="./brand-card.png" alt="VEU | SALAUDDIN brand card" width="2274" height="1222" fetchpriority="high">
+            </span>
+            <span class="flip-face flip-back" aria-hidden="true">
+              <img class="portrait" src="./profile.png" alt="Portrait of Salauddin at sunset by the sea" width="1254" height="1254">
+            </span>
+          </span>
+          <span class="flip-hint"><span class="flip-hint-dot" aria-hidden="true"></span> Tap to flip</span>
+        </button>
       </div>
     </section>
 
@@ -609,20 +665,35 @@
 
     <section class="container" style="padding-bottom:96px">
       <div class="cta">
+        <span class="kicker">Start a project</span>
         <h2>Let&apos;s create something together.</h2>
-        <p>Collaborations, feedback or just a hello — my inbox on Instagram and LinkedIn is always open.</p>
+        <p>Custom digital experiences, standalone Android apps, ERP systems and AI tools — built with a clear vision.</p>
         <div class="actions">
-          <a class="btn btn-primary" href="https://www.linkedin.com/in/salauddin-saif-6a30b6398" target="_blank" rel="noopener noreferrer">Message on LinkedIn</a>
+          <a class="btn btn-primary" href="https://wa.me/918422084001" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
+          <a class="btn btn-ghost" href="tel:+918422084001">Call VEU</a>
+          <a class="btn btn-ghost" href="https://instagram.com/veu.01" target="_blank" rel="noopener noreferrer">Instagram @veu.01</a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/salauddin-saif-6a30b6398" target="_blank" rel="noopener noreferrer">Message on LinkedIn</a>
           <a class="btn btn-ghost" href="https://www.instagram.com/iamsaif.001/" target="_blank" rel="noopener noreferrer">DM on Instagram</a>
         </div>
       </div>
     </section>
   </main>
 
-  <footer>
+  <footer class="site-footer">
     <div class="container footer-inner">
-      <span>© <span id="year">2026</span> Veu · Founded by Salauddin</span>
-      <span>Logos are trademarks of their respective owners.</span>
+      <div class="footer-brand-lockup">
+        <img src="./logo.jpg" alt="VEU metallic V logo" width="42" height="42" loading="lazy">
+        <div><strong>VEU <span aria-hidden="true">|</span> SALAUDDIN</strong><span>Custom Websites • Standalone Android APKs • ERP &amp; AI Tools</span></div>
+      </div>
+      <div class="footer-contact">
+        <a href="https://wa.me/918422084001" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        <a href="tel:+918422084001">Call +91 84220 84001</a>
+        <a href="https://instagram.com/veu.01" target="_blank" rel="noopener noreferrer">Instagram @veu.01</a>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 VEU. Built by Salauddin.</span>
+        <span>Logos are trademarks of their respective owners.</span>
+      </div>
     </div>
   </footer>
 
@@ -732,7 +803,49 @@
       navLinks.classList.remove('open');
       menuButton.setAttribute('aria-expanded', 'false');
     }));
-    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Accessible two-sided founder card
+    const founderFlipCard = document.getElementById('founderFlipCard');
+    founderFlipCard?.addEventListener('click', () => {
+      const flipped = founderFlipCard.classList.toggle('is-flipped');
+      founderFlipCard.setAttribute('aria-pressed', String(flipped));
+      founderFlipCard.setAttribute('aria-label', flipped ? 'Flip back to the VEU brand card' : "Flip founder card to reveal Salauddin's photo");
+    });
+
+    // Scroll reveal + restrained pointer-driven 3D tilt; no dependencies or build step.
+    const motionTargets = '.venture,.character,.comic,.social-card,.app,.cta,.section-head,.faq details';
+    const motionNodes = [...document.querySelectorAll(motionTargets)];
+    motionNodes.forEach((node, index) => {
+      node.classList.add('reveal-3d');
+      node.style.setProperty('--reveal-delay', `${Math.min(index % 6, 5) * 55}ms`);
+    });
+    if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      const revealObserver = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -35px 0px' });
+      motionNodes.forEach(node => revealObserver.observe(node));
+    } else {
+      motionNodes.forEach(node => node.classList.add('is-visible'));
+    }
+    if (window.matchMedia('(hover: hover) and (pointer: fine)').matches &&
+        !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.querySelectorAll('.venture,.character,.comic,.social-card').forEach(card => {
+        card.addEventListener('pointermove', event => {
+          const rect = card.getBoundingClientRect();
+          const x = (event.clientX - rect.left) / rect.width - .5;
+          const y = (event.clientY - rect.top) / rect.height - .5;
+          card.style.transform = `perspective(900px) translateY(-5px) rotateX(${(-y * 5).toFixed(2)}deg) rotateY(${(x * 6).toFixed(2)}deg) translateZ(8px)`;
+        }, { passive: true });
+        card.addEventListener('pointerleave', () => { card.style.transform = ''; }, { passive: true });
+      });
+    }
+
+    document.getElementById('year').textContent = '2026';
   </script>
 </body>
 </html>
