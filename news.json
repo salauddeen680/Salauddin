@@ -1,0 +1,47 @@
+[
+  {
+    "id": "chatveu-android-apk-release",
+    "category": "ChatVeu AI",
+    "date": "2026-12-31",
+    "tag": "APK Release",
+    "title": "ChatVeu Android APK Launches with Liquid Glass UI and App Lock",
+    "summary": "ChatVeu is now available as a signed Android APK designed for fast mobile interactions, featuring our Liquid Glass dark interface, updated adaptive icon, and built-in App Lock.",
+    "content": [
+      "We are releasing the official signed Android APK for ChatVeu alongside our web platform and ongoing Indus Appstore rollout. Designed around a clean Liquid Glass dark interface and a refreshed adaptive launcher icon, the mobile app brings everyday AI assistance to Android in a lightweight, distraction-free experience.",
+      "Under the hood, the release pairs a Capacitor mobile shell with parallel server pre-flight checks and instant optimistic message sending to keep chats responsive on mobile networks. Users can converse naturally across English, Hindi, and Hinglish without switching settings.",
+      "Privacy remains built into the core experience. ChatVeu includes integrated App Lock protection to keep personal conversations secure on shared or personal devices, with direct APK access now live on the VEU platform."
+    ],
+    "ctaLabel": "Download ChatVeu APK",
+    "ctaUrl": "#chatveu-app"
+  },
+  {
+    "id": "chatveu-search-deep-think-reliability",
+    "category": "ChatVeu AI",
+    "date": "2026-12-31",
+    "tag": "AI Update",
+    "title": "ChatVeu 1.5 & 1.5 Pro Upgrade: Live Web Search, Deep Think, and Auto-Failover",
+    "summary": "Live Web Search with clickable source chips, structured Deep Think reasoning, and Gemini-to-Groq fallback routing are now live across ChatVeu 1.5 and 1.5 Pro.",
+    "content": [
+      "ChatVeu now offers two distinct model tiers tailored to everyday and complex workflows. ChatVeu 1.5 handles quick daily questions and casual conversations, while ChatVeu 1.5 Pro pairs with Deep Think mode for structured planning, step-by-step problem solving, and detailed analysis.",
+      "To keep answers current beyond static training data, we upgraded Live Web Search using Tavily integration and native search grounding. When queries require fresh information such as news, schedules, or box office updates, ChatVeu surfaces grounded responses backed by clickable source chips directly below the reply.",
+      "We also strengthened backend reliability with multi-provider routing. Primary Gemini models are now backed by automatic Groq failover on rate limits or timeouts, helping maintain consistent availability alongside improved conversational tone and time awareness."
+    ],
+    "ctaLabel": "Download ChatVeu APK",
+    "ctaUrl": "#chatveu-app"
+  },
+  {
+    "id": "chatveu-multimodal-voice-vision-files",
+    "category": "ChatVeu AI",
+    "date": "2026-12-31",
+    "tag": "Feature Drop",
+    "title": "Multimodal Drop: Real-Time Live Voice, Vision Math Solving, and Expanded File Uploads",
+    "summary": "Speak hands-free with Real-Time Live Voice, upload photos for step-by-step LaTeX math solutions, and analyze PDFs, text, data, and code files directly in chat.",
+    "content": [
+      "ChatVeu now supports hands-free spoken conversations through Real-Time Live Voice, featuring a dedicated listening interface with pause and caption controls. For users who prefer dictating messages into text chat, the composer also includes a built-in microphone capsule.",
+      "Camera and gallery Vision support lets users capture or upload images directly in chat. From handwritten or printed math equations rendered cleanly with LaTeX formatting to everyday visual questions, ChatVeu breaks solutions down step by step in clear, accessible language.",
+      "Document workflows have also expanded beyond PDF summarization. Users can now attach text, structured data, and common code files for quick analysis, explanations, and debugging directly from their phone or browser."
+    ],
+    "ctaLabel": "Download ChatVeu APK",
+    "ctaUrl": "#chatveu-app"
+  }
+]

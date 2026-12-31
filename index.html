@@ -2123,6 +2123,50 @@
       .hero-content > *, .hero-visual { animation: none; }
       *, *::before, *::after { transition-duration: 0.01ms !important; }
     }
+
+  /* VEU newsroom and official app portal */
+  html { overflow-x: clip; scroll-behavior: smooth; }
+  body { overflow-x: clip; }
+  .news-filters{display:flex;flex-wrap:wrap;gap:9px;margin:0 0 24px}
+  .news-filter{border:1px solid rgba(190,205,220,.18);background:rgba(255,255,255,.035);color:var(--text,#f4f5f7);padding:10px 16px;border-radius:999px;font-family:inherit;font-size:.78rem;line-height:1.2;font-weight:600;cursor:pointer;transition:.2s}
+  .news-filter:hover,.news-filter.is-active{border-color:rgba(205,220,235,.55);background:rgba(190,205,220,.13)}
+  .news-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+  .news-card{display:flex;flex-direction:column;min-width:0;padding:22px;border:1px solid rgba(190,205,220,.15);border-radius:22px;background:linear-gradient(145deg,rgba(255,255,255,.075),rgba(255,255,255,.025));box-shadow:0 18px 50px rgba(0,0,0,.18)}
+  .news-card-top,.news-meta{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+  .news-category,.news-release{font-size:.68rem;font-weight:700;letter-spacing:.04em;padding:6px 10px;border-radius:99px;background:rgba(190,205,220,.1);border:1px solid rgba(190,205,220,.16)}
+  .news-release{color:#d9e2ed}
+  .news-date{font-size:.76rem;color:var(--muted,#9ba3ad);margin:15px 0 8px}
+  .news-card h3{font:600 1.12rem/1.35 'Space Grotesk',sans-serif;margin:0 0 10px}
+  .news-card p{color:var(--muted,#aeb5bf);font-size:.88rem;line-height:1.65;margin:0 0 18px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .news-read{margin-top:auto;align-self:flex-start;border:0;background:none;color:#e2e8f0;font-weight:700;padding:8px 0;cursor:pointer}
+  .news-read:hover{text-decoration:underline;text-underline-offset:4px}
+  .official-apps{display:grid;gap:20px;padding-bottom:64px}
+  .official-app-card{scroll-margin-top:110px;padding:clamp(20px,4vw,34px);border:1px solid rgba(190,205,220,.17);border-radius:26px;background:linear-gradient(135deg,rgba(255,255,255,.075),rgba(255,255,255,.025));box-shadow:0 22px 70px rgba(0,0,0,.22)}
+  .official-app-head,.official-brand,.official-badges,.official-actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+  .official-app-head{justify-content:space-between}
+  .official-brand{gap:14px}.official-brand h3{font:700 clamp(1.3rem,3vw,1.8rem)/1.2 'Space Grotesk',sans-serif;margin:4px 0 0}
+  .official-icon{width:62px;height:62px;object-fit:contain;border-radius:17px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.06);padding:5px}
+  .text-icon{display:grid;place-items:center;color:#dce5ee;font:700 2rem 'Space Grotesk',sans-serif}
+  .verified-badge{font-size:.7rem;font-weight:700;color:#d5e9dc;background:rgba(90,170,120,.12);border:1px solid rgba(110,190,140,.3);padding:7px 11px;border-radius:99px}
+  .official-description{color:var(--muted,#aeb5bf);margin:20px 0;line-height:1.7}
+  .official-content{display:grid;grid-template-columns:1.2fr .8fr;gap:18px;align-items:stretch}
+  .download-label{font-size:.68rem;text-transform:uppercase;letter-spacing:.13em;color:#b8c5d2;font-weight:700}
+  .feature-list{padding-left:19px;margin:12px 0 0;display:grid;gap:9px;color:var(--text,#e8ebef);font-size:.9rem}
+  .install-panel{padding:17px 19px;border-radius:17px;background:rgba(0,0,0,.2);border:1px solid rgba(255,255,255,.09)}
+  .install-panel h4{margin:0 0 10px;font:600 .9rem 'Space Grotesk',sans-serif}
+  .install-panel ol{padding-left:20px;margin:0;display:grid;gap:8px;color:var(--muted,#aeb5bf);font-size:.82rem;line-height:1.45}
+  .official-actions{margin-top:22px}.official-actions .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px}
+  body.news-modal-open{overflow:hidden}.news-modal[hidden]{display:none}.news-modal{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;padding:18px}
+  .news-modal-backdrop{position:absolute;inset:0;background:rgba(0,0,0,.78);backdrop-filter:blur(10px)}
+  .news-modal-panel{position:relative;width:min(720px,100%);max-height:min(86vh,820px);overflow:auto;padding:clamp(22px,4vw,38px);border:1px solid rgba(210,220,232,.2);border-radius:24px;background:#101318;color:#f3f5f7;box-shadow:0 30px 100px rgba(0,0,0,.6);overscroll-behavior:contain}
+  .news-modal-close{position:sticky;top:0;float:right;width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,255,255,.2);background:#20252d;color:white;font-size:1.5rem;cursor:pointer;z-index:2}
+  .news-modal-panel h2{font:700 clamp(1.35rem,4vw,2rem)/1.3 'Space Grotesk',sans-serif;margin:18px 42px 10px 0}
+  .news-modal-panel p{color:#c2c8d0;line-height:1.8;font-size:.94rem}
+  .news-modal-meta{color:#aeb8c4;font-size:.82rem}
+  @media(max-width:850px){.news-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media(max-width:600px){.news-grid{grid-template-columns:1fr}.official-content{grid-template-columns:1fr}.official-app-head{align-items:flex-start}.official-badges{gap:7px}.official-actions{align-items:stretch;flex-direction:column}.official-actions .btn{width:100%;box-sizing:border-box}.news-modal{padding:10px}.news-modal-panel{max-height:90vh;border-radius:19px}.news-filters{gap:7px}.news-filter{padding:9px 12px}}
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.news-filter{transition:none}}
+
   </style>
 </head>
 <body>
@@ -2147,6 +2191,7 @@
           <a href="#services">Services</a>
           <a href="#about">About</a>
           <a href="#apps">Apps</a>
+          <a href="#news">News</a>
           <a href="#comics">Comics</a>
           <a class="nav-cta" href="#connect">Connect</a>
         </nav>
@@ -2203,7 +2248,7 @@
               <span class="venture-kind">AI Assistant</span>
               <h3>ChatVeu</h3>
               <p>Next-generation multilingual AI voice assistant, chat platform and Android app engineered for fast, natural conversations.</p>
-              <a class="btn btn-ghost" href="#connect">Get ChatVeu updates <span aria-hidden="true">↗</span></a>
+              <a class="btn btn-ghost" href="#chatveu-app">Get ChatVeu APK <span aria-hidden="true">↗</span></a>
             </article>
 
             <article class="glass-card stack-card" style="--stack-i: 1;">
@@ -2214,7 +2259,7 @@
               <span class="venture-kind">Billing &amp; Store ERP</span>
               <h3>MediVeu ERP</h3>
               <p>Complete ERP and billing software built for stores and businesses to generate bills, manage inventory and track sales seamlessly.</p>
-              <a class="btn btn-primary" href="https://www.mediveu.site/mediveu.apk" target="_blank" rel="noopener noreferrer">Download MediVeu ERP <span aria-hidden="true">↗</span></a>
+              <a class="btn btn-primary" href="#mediveu-app">Download MediVeu ERP <span aria-hidden="true">↗</span></a>
             </article>
 
             <article class="glass-card stack-card" style="--stack-i: 2;">
@@ -2225,7 +2270,7 @@
               <span class="venture-kind">Cosmic Cinematic Universe</span>
               <h3>CCU Studios</h3>
               <p>Independent digital publishing studio creating original comics, manga and interconnected superhero universes.</p>
-              <a class="btn btn-ghost" href="https://ccu-studios.vercel.app/" target="_blank" rel="noopener noreferrer">Visit CCU Studios <span aria-hidden="true">↗</span></a>
+              <a class="btn btn-ghost" href="#ccu-app">Download CCU Studios <span aria-hidden="true">↗</span></a>
             </article>
           </div>
         </div>
@@ -2322,63 +2367,79 @@
         </div>
       </section>
 
-      <!-- APPS -->
+      <!-- VEU NEWSROOM -->
+      <section class="section" id="news">
+        <div class="container">
+          <div class="section-head reveal-item">
+            <div><span class="kicker">Latest from the ecosystem</span><h2>VEU Newsroom — AI, APK &amp; Studio Updates</h2><p>Product releases, feature drops and studio announcements from across VEU.</p></div>
+          </div>
+          <div class="news-filters" id="newsFilters" role="group" aria-label="Filter newsroom updates">
+            <button class="news-filter is-active" type="button" data-category="All" aria-pressed="true">All</button>
+            <button class="news-filter" type="button" data-category="ChatVeu AI" aria-pressed="false">ChatVeu AI</button>
+            <button class="news-filter" type="button" data-category="MediVeu ERP" aria-pressed="false">MediVeu ERP</button>
+            <button class="news-filter" type="button" data-category="CCU Studios" aria-pressed="false">CCU Studios</button>
+            <button class="news-filter" type="button" data-category="VEU" aria-pressed="false">VEU</button>
+          </div>
+          <div class="news-grid" id="newsGrid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <!-- OFFICIAL ANDROID DOWNLOAD PORTAL -->
       <section class="section" id="apps">
         <div class="container">
           <div class="section-head reveal-item">
-            <div>
-              <span class="kicker">Android apps</span>
-              <h2>Apps &amp; tools</h2>
-              <p>Download the CCU Studios comics app or MediVeu ERP for Android.</p>
-            </div>
+            <div><span class="kicker">Official Android downloads</span><h2>VEU App Downloads</h2><p>Get the official Android builds directly from the VEU product teams.</p></div>
           </div>
-
-          <div class="apps-list">
-            <article class="glass-card app-card reveal-item">
-              <img class="app-icon" src="https://ccu-studios.vercel.app/ccu-logo.png" alt="CCU Studios app icon" width="110" height="110" loading="lazy">
-              <div>
-                <h3>CCU Studios</h3>
-                <div class="app-meta">
-                  <span class="android-badge"><img src="./icons/android.svg" alt="" width="13" height="13"></span>
-                  <span>Android · CCU Studios</span>
-                </div>
-                <p>The official CCU Studios experience — browse the Cosmic Cinematic Universe, discover characters and read the latest issues.</p>
-                <div class="tags"><span class="tag">Android APK</span><span class="tag">Comics reader</span><span class="tag">Free</span></div>
+          <div class="official-apps">
+            <article class="glass-card official-app-card reveal-item" id="chatveu-app">
+              <div class="official-app-head">
+                <div class="official-brand"><span class="official-icon text-icon">V</span><div><span class="kicker">VEU · Artificial intelligence</span><h3>ChatVeu AI</h3></div></div>
+                <div class="official-badges"><span class="verified-badge">✓ Official Android Build</span><span class="tag">v1.0</span><span class="tag"><img src="./icons/android.svg" alt="" width="13" height="13" style="vertical-align:-2px;margin-right:4px">Android 8.0+</span></div>
               </div>
-              <div class="app-side">
-                <a class="btn btn-primary" href="https://drive.google.com/uc?export=download&amp;id=1vcTaUBnEt06x6PorON98KA2NVn0tngff" target="_blank" rel="noopener noreferrer">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14"/></svg>
-                  Download APK
-                </a>
-                <a class="btn btn-ghost" href="https://ccu-studios.vercel.app/" target="_blank" rel="noopener noreferrer">Open web version</a>
-                <small>Android may ask you to allow installs from your browser.</small>
+              <p class="official-description">Your everyday multilingual AI companion, built for fast and natural conversations.</p>
+              <div class="official-content">
+                <div><span class="download-label">Direct Download</span><ul class="feature-list"><li>Multi-model AI chat</li><li>Voice input</li><li>Fast responses</li><li>Built by VEU</li></ul></div>
+                <div class="install-panel"><h4>Quick install</h4><ol><li>Download the APK</li><li>Allow browser installs if prompted</li><li>Install &amp; Launch</li></ol></div>
               </div>
+              <div class="official-actions"><a class="btn btn-primary" href="./chatveu.apk" download="ChatVeu-Official.apk">↓ Download ChatVeu APK</a><a class="btn btn-ghost" href="#connect">Follow AI Updates</a></div>
             </article>
 
-            <p class="app-credit">Created by <a href="#about">Salauddin</a> (also known as Salauddin Saif), founder of VEU &amp; CCU Studios.</p>
+            <article class="glass-card official-app-card reveal-item" id="mediveu-app">
+              <div class="official-app-head">
+                <div class="official-brand"><img class="official-icon" src="./mediveu-icon.png" alt="MediVeu ERP icon" width="64" height="64"><div><span class="kicker">VEU · Retail technology</span><h3>MediVeu ERP</h3></div></div>
+                <div class="official-badges"><span class="verified-badge">✓ Official Store ERP Build</span><span class="tag">v1.0</span><span class="tag"><img src="./icons/android.svg" alt="" width="13" height="13" style="vertical-align:-2px;margin-right:4px">Android 8.0+</span></div>
+              </div>
+              <p class="official-description">A practical store management platform for billing, inventory and day-to-day retail operations.</p>
+              <div class="official-content">
+                <div><span class="download-label">Direct Download</span><ul class="feature-list"><li>Smart store billing</li><li>Inventory tracking</li><li>Sales records</li><li>Built for Indian retail stores</li></ul></div>
+                <div class="install-panel"><h4>Quick install</h4><ol><li>Download the APK</li><li>Allow browser installs if prompted</li><li>Install &amp; Launch</li></ol></div>
+              </div>
+              <div class="official-actions"><a class="btn btn-primary" href="./mediveu.apk" download="MediVeu-ERP-Official.apk">↓ Download MediVeu ERP APK</a><a class="btn btn-ghost" href="https://www.mediveu.site/" target="_blank" rel="noopener noreferrer">Visit MediVeu Web ↗</a></div>
+            </article>
 
-            <article class="glass-card app-card reveal-item">
-              <img class="app-icon" src="./mediveu-icon.png" alt="MediVeu ERP app icon" width="110" height="110" loading="lazy">
-              <div>
-                <h3>MediVeu ERP</h3>
-                <div class="app-meta">
-                  <span class="android-badge"><img src="./icons/android.svg" alt="" width="13" height="13"></span>
-                  <span>Android · ERP &amp; Billing</span>
-                </div>
-                <p>MediVeu ERP for Android — fast store billing, inventory management and business records on mobile.</p>
-                <div class="tags"><span class="tag">Android APK</span><span class="tag">ERP</span><span class="tag">Billing</span></div>
+            <article class="glass-card official-app-card reveal-item" id="ccu-app">
+              <div class="official-app-head">
+                <div class="official-brand"><img class="official-icon" src="https://ccu-studios.vercel.app/ccu-logo.png" alt="CCU Studios logo" width="64" height="64"><div><span class="kicker">VEU · Original storytelling</span><h3>CCU Studios</h3></div></div>
+                <div class="official-badges"><span class="verified-badge">✓ Official Comics App</span><span class="tag">v1.0</span><span class="tag"><img src="./icons/android.svg" alt="" width="13" height="13" style="vertical-align:-2px;margin-right:4px">Android 8.0+</span></div>
               </div>
-              <div class="app-side">
-                <a class="btn btn-primary" href="https://www.mediveu.site/mediveu.apk" target="_blank" rel="noopener noreferrer">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14"/></svg>
-                  Download MediVeu ERP
-                </a>
-                <small>Android may ask you to allow installs from your browser.</small>
+              <p class="official-description">Explore the Cosmic Cinematic Universe through an expanding library of original comics and stories.</p>
+              <div class="official-content">
+                <div><span class="download-label">Direct Download</span><ul class="feature-list"><li>23+ original comics</li><li>Cosmic Cinematic Universe library</li><li>Free direct reader</li></ul></div>
+                <div class="install-panel"><h4>Quick install</h4><ol><li>Download the APK</li><li>Allow browser installs if prompted</li><li>Install &amp; Launch</li></ol></div>
               </div>
+              <div class="official-actions"><a class="btn btn-primary" href="./ccu-studios.apk" download="CCU-Studios-Official.apk">↓ Download CCU Studios APK</a><a class="btn btn-ghost" href="https://ccu-studios.vercel.app/" target="_blank" rel="noopener noreferrer">Open Web Reader ↗</a></div>
             </article>
           </div>
         </div>
       </section>
+
+      <div class="news-modal" id="newsModal" hidden>
+        <div class="news-modal-backdrop" data-modal-close></div>
+        <section class="news-modal-panel" role="dialog" aria-modal="true" aria-labelledby="newsModalTitle" tabindex="-1">
+          <button class="news-modal-close" type="button" aria-label="Close update" data-modal-close>×</button>
+          <div id="newsModalBody"></div>
+        </section>
+      </div>
 
       <!-- ORIGINAL COMICS — CENTER-STAGE 3D STUDIO SHOWCASE (NO GRID, WIDE SPACING, ANIMATED TITLES BELOW) -->
       <section class="showcase-section" id="comics">
@@ -3050,6 +3111,138 @@
       showcase.render(true);
     }
     scheduleFrame();
+
+    // Newsroom: render immediately from the embedded fallback, then refresh from news.json.
+    const NEWS_FALLBACK = [
+  {
+    "id": "chatveu-android-apk-release",
+    "category": "ChatVeu AI",
+    "date": "2026-12-31",
+    "tag": "APK Release",
+    "title": "ChatVeu Android APK Launches with Liquid Glass UI and App Lock",
+    "summary": "ChatVeu is now available as a signed Android APK designed for fast mobile interactions, featuring our Liquid Glass dark interface, updated adaptive icon, and built-in App Lock.",
+    "content": [
+      "We are releasing the official signed Android APK for ChatVeu alongside our web platform and ongoing Indus Appstore rollout. Designed around a clean Liquid Glass dark interface and a refreshed adaptive launcher icon, the mobile app brings everyday AI assistance to Android in a lightweight, distraction-free experience.",
+      "Under the hood, the release pairs a Capacitor mobile shell with parallel server pre-flight checks and instant optimistic message sending to keep chats responsive on mobile networks. Users can converse naturally across English, Hindi, and Hinglish without switching settings.",
+      "Privacy remains built into the core experience. ChatVeu includes integrated App Lock protection to keep personal conversations secure on shared or personal devices, with direct APK access now live on the VEU platform."
+    ],
+    "ctaLabel": "Download ChatVeu APK",
+    "ctaUrl": "#chatveu-app"
+  },
+  {
+    "id": "chatveu-search-deep-think-reliability",
+    "category": "ChatVeu AI",
+    "date": "2026-12-31",
+    "tag": "AI Update",
+    "title": "ChatVeu 1.5 & 1.5 Pro Upgrade: Live Web Search, Deep Think, and Auto-Failover",
+    "summary": "Live Web Search with clickable source chips, structured Deep Think reasoning, and Gemini-to-Groq fallback routing are now live across ChatVeu 1.5 and 1.5 Pro.",
+    "content": [
+      "ChatVeu now offers two distinct model tiers tailored to everyday and complex workflows. ChatVeu 1.5 handles quick daily questions and casual conversations, while ChatVeu 1.5 Pro pairs with Deep Think mode for structured planning, step-by-step problem solving, and detailed analysis.",
+      "To keep answers current beyond static training data, we upgraded Live Web Search using Tavily integration and native search grounding. When queries require fresh information such as news, schedules, or box office updates, ChatVeu surfaces grounded responses backed by clickable source chips directly below the reply.",
+      "We also strengthened backend reliability with multi-provider routing. Primary Gemini models are now backed by automatic Groq failover on rate limits or timeouts, helping maintain consistent availability alongside improved conversational tone and time awareness."
+    ],
+    "ctaLabel": "Download ChatVeu APK",
+    "ctaUrl": "#chatveu-app"
+  },
+  {
+    "id": "chatveu-multimodal-voice-vision-files",
+    "category": "ChatVeu AI",
+    "date": "2026-12-31",
+    "tag": "Feature Drop",
+    "title": "Multimodal Drop: Real-Time Live Voice, Vision Math Solving, and Expanded File Uploads",
+    "summary": "Speak hands-free with Real-Time Live Voice, upload photos for step-by-step LaTeX math solutions, and analyze PDFs, text, data, and code files directly in chat.",
+    "content": [
+      "ChatVeu now supports hands-free spoken conversations through Real-Time Live Voice, featuring a dedicated listening interface with pause and caption controls. For users who prefer dictating messages into text chat, the composer also includes a built-in microphone capsule.",
+      "Camera and gallery Vision support lets users capture or upload images directly in chat. From handwritten or printed math equations rendered cleanly with LaTeX formatting to everyday visual questions, ChatVeu breaks solutions down step by step in clear, accessible language.",
+      "Document workflows have also expanded beyond PDF summarization. Users can now attach text, structured data, and common code files for quick analysis, explanations, and debugging directly from their phone or browser."
+    ],
+    "ctaLabel": "Download ChatVeu APK",
+    "ctaUrl": "#chatveu-app"
+  }
+];
+    const newsGrid = document.getElementById('newsGrid');
+    const newsFilters = document.getElementById('newsFilters');
+    const newsModal = document.getElementById('newsModal');
+    const newsModalBody = document.getElementById('newsModalBody');
+    const newsModalPanel = newsModal ? newsModal.querySelector('.news-modal-panel') : null;
+    let newsroomItems = NEWS_FALLBACK.slice();
+    let activeNewsCategory = 'All';
+    let lastNewsTrigger = null;
+    const formatNewsDate = value => {
+      const d = new Date(value + 'T00:00:00');
+      return Number.isNaN(d.getTime()) ? value : new Intl.DateTimeFormat('en-IN', {day:'numeric',month:'long',year:'numeric'}).format(d);
+    };
+    const renderNews = () => {
+      if (!newsGrid) return;
+      const items = newsroomItems.filter(item => activeNewsCategory === 'All' || item.category === activeNewsCategory);
+      newsGrid.innerHTML = items.length ? items.map(item => `
+        <article class="news-card">
+          <div class="news-card-top"><span class="news-category">${esc(item.category)}</span><span class="news-release">${esc(item.tag)}</span></div>
+          <div class="news-date">${esc(formatNewsDate(item.date))}</div>
+          <h3>${esc(item.title)}</h3><p>${esc(item.summary)}</p>
+          <button class="news-read" type="button" data-news-id="${esc(item.id)}">Read full update →</button>
+        </article>`).join('') : '<p class="news-empty">No updates in this category yet.</p>';
+    };
+    const openNews = item => {
+      if (!newsModal || !newsModalBody || !item) return;
+      lastNewsTrigger = document.activeElement;
+      newsModalBody.innerHTML = `<div class="news-modal-meta"><span class="news-category">${esc(item.category)}</span> &nbsp;·&nbsp; ${esc(item.tag)} &nbsp;·&nbsp; ${esc(formatNewsDate(item.date))}</div>
+        <h2 id="newsModalTitle">${esc(item.title)}</h2>
+        ${(Array.isArray(item.content) ? item.content : []).map(p => `<p>${esc(p)}</p>`).join('')}
+        <a class="btn btn-primary" href="${esc(item.ctaUrl || '#connect')}">${esc(item.ctaLabel || 'Explore update')} →</a>`;
+      newsModal.hidden = false;
+      document.body.classList.add('news-modal-open');
+      if (newsModalPanel) newsModalPanel.focus();
+    };
+    const closeNews = () => {
+      if (!newsModal || newsModal.hidden) return;
+      newsModal.hidden = true;
+      document.body.classList.remove('news-modal-open');
+      if (lastNewsTrigger && typeof lastNewsTrigger.focus === 'function') lastNewsTrigger.focus();
+    };
+    if (newsGrid) {
+      renderNews();
+      newsGrid.addEventListener('click', event => {
+        const button = event.target.closest('[data-news-id]');
+        if (!button) return;
+        openNews(newsroomItems.find(item => item.id === button.dataset.newsId));
+      });
+    }
+    if (newsFilters) newsFilters.addEventListener('click', event => {
+      const button = event.target.closest('[data-category]');
+      if (!button) return;
+      activeNewsCategory = button.dataset.category;
+      newsFilters.querySelectorAll('[data-category]').forEach(pill => {
+        const selected = pill === button;
+        pill.classList.toggle('is-active', selected);
+        pill.setAttribute('aria-pressed', String(selected));
+      });
+      renderNews();
+    });
+    if (newsModal) {
+      newsModal.addEventListener('click', event => {
+        if (event.target.closest('[data-modal-close]')) closeNews();
+      });
+      document.addEventListener('keydown', event => {
+        if (event.key === 'Escape' && !newsModal.hidden) closeNews();
+        if (event.key === 'Tab' && !newsModal.hidden && newsModalPanel) {
+          const focusable = Array.from(newsModalPanel.querySelectorAll('a[href],button:not([disabled])'));
+          if (!focusable.length) return;
+          const first = focusable[0], last = focusable[focusable.length - 1];
+          if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus(); }
+          else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
+        }
+      });
+    }
+    fetch('./news.json', {cache:'no-cache'})
+      .then(response => { if (!response.ok) throw new Error('News feed unavailable'); return response.json(); })
+      .then(data => {
+        if (Array.isArray(data) && data.every(item => item && item.id && item.category && item.title && Array.isArray(item.content))) {
+          newsroomItems = data;
+          renderNews();
+        }
+      })
+      .catch(() => { /* Keep embedded news visible when offline or previewing locally. */ });
   })();
   </script>
 </body>
