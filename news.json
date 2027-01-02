@@ -1,47 +1,47 @@
 [
   {
-    "id": "chatveu-android-apk-release",
+    "id": "chatveu-v1-0-9-made-for-india",
     "category": "ChatVeu AI",
-    "date": "2026-12-31",
+    "date": "2027-01-02",
     "tag": "APK Release",
-    "title": "ChatVeu Android APK Launches with Liquid Glass UI and App Lock",
-    "summary": "ChatVeu is now available as a signed Android APK designed for fast mobile interactions, featuring our Liquid Glass dark interface, updated adaptive icon, and built-in App Lock.",
+    "title": "ChatVeu v1.0.9: Made-in-India AI Assistant Rolling Out to Android & Indus Appstore",
+    "summary": "Built in India for Indian users, ChatVeu v1.0.9 brings fast everyday AI chat, natural multilingual conversations across Indian languages, and built-in App Lock privacy.",
     "content": [
-      "We are releasing the official signed Android APK for ChatVeu alongside our web platform and ongoing Indus Appstore rollout. Designed around a clean Liquid Glass dark interface and a refreshed adaptive launcher icon, the mobile app brings everyday AI assistance to Android in a lightweight, distraction-free experience.",
-      "Under the hood, the release pairs a Capacitor mobile shell with parallel server pre-flight checks and instant optimistic message sending to keep chats responsive on mobile networks. Users can converse naturally across English, Hindi, and Hinglish without switching settings.",
-      "Privacy remains built into the core experience. ChatVeu includes integrated App Lock protection to keep personal conversations secure on shared or personal devices, with direct APK access now live on the VEU platform."
+      "ChatVeu v1.0.9 is built in India by VEU for how people across the country actually talk, study, work, and search on their phones. The signed Android APK is already available to download on the VEU website, while the official Indus Appstore (PhonePe Appstore) release is in final review and set to go live shortly.",
+      "Instead of sounding stiff or overly formal, ChatVeu adapts to everyday Indian conversation. You can type or speak naturally in English, Hindi, Hinglish, Urdu, Punjabi, Marathi, and more—and ChatVeu replies in your own language, script, and tone.",
+      "Designed with a clean Liquid Glass interface in both Dark and Light modes, v1.0.9 keeps the experience fast and lightweight on mobile. Built-in App Lock also protects your personal chats on your phone."
     ],
-    "ctaLabel": "Download ChatVeu APK",
+    "ctaLabel": "Download ChatVeu v1.0.9 APK",
     "ctaUrl": "#chatveu-app"
   },
   {
-    "id": "chatveu-search-deep-think-reliability",
+    "id": "chatveu-all-in-one-ai-capabilities",
     "category": "ChatVeu AI",
-    "date": "2026-12-31",
-    "tag": "AI Update",
-    "title": "ChatVeu 1.5 & 1.5 Pro Upgrade: Live Web Search, Deep Think, and Auto-Failover",
-    "summary": "Live Web Search with clickable source chips, structured Deep Think reasoning, and Gemini-to-Groq fallback routing are now live across ChatVeu 1.5 and 1.5 Pro.",
-    "content": [
-      "ChatVeu now offers two distinct model tiers tailored to everyday and complex workflows. ChatVeu 1.5 handles quick daily questions and casual conversations, while ChatVeu 1.5 Pro pairs with Deep Think mode for structured planning, step-by-step problem solving, and detailed analysis.",
-      "To keep answers current beyond static training data, we upgraded Live Web Search using Tavily integration and native search grounding. When queries require fresh information such as news, schedules, or box office updates, ChatVeu surfaces grounded responses backed by clickable source chips directly below the reply.",
-      "We also strengthened backend reliability with multi-provider routing. Primary Gemini models are now backed by automatic Groq failover on rate limits or timeouts, helping maintain consistent availability alongside improved conversational tone and time awareness."
-    ],
-    "ctaLabel": "Download ChatVeu APK",
-    "ctaUrl": "#chatveu-app"
-  },
-  {
-    "id": "chatveu-multimodal-voice-vision-files",
-    "category": "ChatVeu AI",
-    "date": "2026-12-31",
+    "date": "2027-01-02",
     "tag": "Feature Drop",
-    "title": "Multimodal Drop: Real-Time Live Voice, Vision Math Solving, and Expanded File Uploads",
-    "summary": "Speak hands-free with Real-Time Live Voice, upload photos for step-by-step LaTeX math solutions, and analyze PDFs, text, data, and code files directly in chat.",
+    "title": "Everything You Can Do in ChatVeu: Live Voice, Web Search, Vision, and File Analysis",
+    "summary": "Switch between ChatVeu 1.5 and 1.5 Pro, talk hands-free with Live Voice, search the live web with sources, solve photo math problems, and upload documents in one app.",
     "content": [
-      "ChatVeu now supports hands-free spoken conversations through Real-Time Live Voice, featuring a dedicated listening interface with pause and caption controls. For users who prefer dictating messages into text chat, the composer also includes a built-in microphone capsule.",
-      "Camera and gallery Vision support lets users capture or upload images directly in chat. From handwritten or printed math equations rendered cleanly with LaTeX formatting to everyday visual questions, ChatVeu breaks solutions down step by step in clear, accessible language.",
-      "Document workflows have also expanded beyond PDF summarization. Users can now attach text, structured data, and common code files for quick analysis, explanations, and debugging directly from their phone or browser."
+      "ChatVeu brings everyday AI tools together in one simple mobile app. Switch effortlessly between ChatVeu 1.5 for fast daily questions and casual chat, or ChatVeu 1.5 Pro with Deep Think mode when you need step-by-step problem solving, study help, coding support, or detailed planning.",
+      "Need up-to-date answers? Live Web Search pulls current information on news, exams, events, and daily queries—complete with clickable source links right below the reply so you can check the details yourself.",
+      "Beyond typing, ChatVeu lets you talk hands-free with Real-Time Live Voice or use the built-in mic to speak directly into chat. You can also upload photos from your camera or gallery to solve math questions step by step, or attach PDFs, notes, spreadsheets, and code files for quick summaries and explanations."
     ],
-    "ctaLabel": "Download ChatVeu APK",
+    "ctaLabel": "Explore ChatVeu",
+    "ctaUrl": "#chatveu-app"
+  },
+  {
+    "id": "chatveu-v1-0-10-upcoming-update",
+    "category": "ChatVeu AI",
+    "date": "2027-01-02",
+    "tag": "AI Update",
+    "title": "Coming Next in ChatVeu v1.0.10: Prompt Enhancer, Pro Compare, and Expert Modes",
+    "summary": "Following the Indus Appstore rollout of v1.0.9, ChatVeu v1.0.10 will bring 1-tap Prompt Enhancement, side-by-side 1.5 vs 1.5 Pro answers, and dedicated Expert Modes.",
+    "content": [
+      "Right after the v1.0.9 release goes live on Indus Appstore, ChatVeu v1.0.10 will roll out as a direct update on both Indus Appstore and VEU. Existing v1.0.9 users will be able to upgrade smoothly to unlock the new experience.",
+      "ChatVeu v1.0.10 introduces a 1-tap Enhance Prompt button right inside the chat box to turn rough ideas into clear prompts in your own language, a side-by-side 'Compare with 1.5 Pro' view to check quick and detailed answers together, and 1-tap Expert Modes including Study Tutor, Pro Coder, Creator & Business, and Fact-Checker.",
+      "The update also adds smart follow-up question suggestions, a Stop button while answers are generating, quick response feedback reporting, and automatic in-app update alerts so Android users always know when a newer version is ready."
+    ],
+    "ctaLabel": "Get ChatVeu APK",
     "ctaUrl": "#chatveu-app"
   }
 ]
